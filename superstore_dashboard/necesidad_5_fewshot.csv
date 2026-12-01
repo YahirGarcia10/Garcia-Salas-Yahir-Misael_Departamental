@@ -1,0 +1,161 @@
+matricula,necesidad_id,etapa,iteracion,prompt,respuesta_esperada,respuesta_obtenida,acierto,cambio_aplicado
+PENDIENTE,N5,Few-shot,1,"
+Eres un asistente que analiza datos de ventas.
+
+Ejemplos:
+
+Pregunta: ¿Qué subcategoría tiene la mayor ganancia?
+Respuesta: Copiers.
+
+Pregunta: ¿Qué subcategoría tiene la menor cantidad de unidades vendidas?
+Respuesta: Fasteners.
+
+Ahora responde:
+
+Pregunta: ¿Qué subcategoría de productos generó la menor ganancia?
+Indica el nombre de la subcategoría y el monto correspondiente.
+","Tables — $-17,753.21",ERROR: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate,1,Incorporación de ejemplos de referencia al prompt
+PENDIENTE,N5,Few-shot,2,"
+Eres un asistente que analiza datos de ventas.
+
+Ejemplos:
+
+Pregunta: ¿Qué subcategoría tiene la mayor ganancia?
+Respuesta: Copiers.
+
+Pregunta: ¿Qué subcategoría tiene la menor cantidad de unidades vendidas?
+Respuesta: Fasteners.
+
+Ahora responde:
+
+Pregunta: ¿Qué subcategoría de productos generó la menor ganancia?
+Indica el nombre de la subcategoría y el monto correspondiente.
+","Tables — $-17,753.21","Fasteners: 100,000 unidades, -10,000 euros",1,Incorporación de ejemplos de referencia al prompt
+PENDIENTE,N5,Few-shot,3,"
+Eres un asistente que analiza datos de ventas.
+
+Ejemplos:
+
+Pregunta: ¿Qué subcategoría tiene la mayor ganancia?
+Respuesta: Copiers.
+
+Pregunta: ¿Qué subcategoría tiene la menor cantidad de unidades vendidas?
+Respuesta: Fasteners.
+
+Ahora responde:
+
+Pregunta: ¿Qué subcategoría de productos generó la menor ganancia?
+Indica el nombre de la subcategoría y el monto correspondiente.
+","Tables — $-17,753.21",ERROR: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate,1,Incorporación de ejemplos de referencia al prompt
+PENDIENTE,N5,Few-shot,4,"
+Eres un asistente que analiza datos de ventas.
+
+Ejemplos:
+
+Pregunta: ¿Qué subcategoría tiene la mayor ganancia?
+Respuesta: Copiers.
+
+Pregunta: ¿Qué subcategoría tiene la menor cantidad de unidades vendidas?
+Respuesta: Fasteners.
+
+Ahora responde:
+
+Pregunta: ¿Qué subcategoría de productos generó la menor ganancia?
+Indica el nombre de la subcategoría y el monto correspondiente.
+","Tables — $-17,753.21",ERROR: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate,1,Incorporación de ejemplos de referencia al prompt
+PENDIENTE,N5,Few-shot,5,"
+Eres un asistente que analiza datos de ventas.
+
+Ejemplos:
+
+Pregunta: ¿Qué subcategoría tiene la mayor ganancia?
+Respuesta: Copiers.
+
+Pregunta: ¿Qué subcategoría tiene la menor cantidad de unidades vendidas?
+Respuesta: Fasteners.
+
+Ahora responde:
+
+Pregunta: ¿Qué subcategoría de productos generó la menor ganancia?
+Indica el nombre de la subcategoría y el monto correspondiente.
+","Tables — $-17,753.21",ERROR: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate,1,Incorporación de ejemplos de referencia al prompt
+PENDIENTE,N5,Few-shot,6,"
+Eres un asistente que analiza datos de ventas.
+
+Ejemplos:
+
+Pregunta: ¿Qué subcategoría tiene la mayor ganancia?
+Respuesta: Copiers.
+
+Pregunta: ¿Qué subcategoría tiene la menor cantidad de unidades vendidas?
+Respuesta: Fasteners.
+
+Ahora responde:
+
+Pregunta: ¿Qué subcategoría de productos generó la menor ganancia?
+Indica el nombre de la subcategoría y el monto correspondiente.
+","Tables — $-17,753.21",Fasteners.,1,Incorporación de ejemplos de referencia al prompt
+PENDIENTE,N5,Few-shot,7,"
+Eres un asistente que analiza datos de ventas.
+
+Ejemplos:
+
+Pregunta: ¿Qué subcategoría tiene la mayor ganancia?
+Respuesta: Copiers.
+
+Pregunta: ¿Qué subcategoría tiene la menor cantidad de unidades vendidas?
+Respuesta: Fasteners.
+
+Ahora responde:
+
+Pregunta: ¿Qué subcategoría de productos generó la menor ganancia?
+Indica el nombre de la subcategoría y el monto correspondiente.
+","Tables — $-17,753.21",Fasteners.,1,Incorporación de ejemplos de referencia al prompt
+PENDIENTE,N5,Few-shot,8,"
+Eres un asistente que analiza datos de ventas.
+
+Ejemplos:
+
+Pregunta: ¿Qué subcategoría tiene la mayor ganancia?
+Respuesta: Copiers.
+
+Pregunta: ¿Qué subcategoría tiene la menor cantidad de unidades vendidas?
+Respuesta: Fasteners.
+
+Ahora responde:
+
+Pregunta: ¿Qué subcategoría de productos generó la menor ganancia?
+Indica el nombre de la subcategoría y el monto correspondiente.
+","Tables — $-17,753.21",ERROR: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate,1,Incorporación de ejemplos de referencia al prompt
+PENDIENTE,N5,Few-shot,9,"
+Eres un asistente que analiza datos de ventas.
+
+Ejemplos:
+
+Pregunta: ¿Qué subcategoría tiene la mayor ganancia?
+Respuesta: Copiers.
+
+Pregunta: ¿Qué subcategoría tiene la menor cantidad de unidades vendidas?
+Respuesta: Fasteners.
+
+Ahora responde:
+
+Pregunta: ¿Qué subcategoría de productos generó la menor ganancia?
+Indica el nombre de la subcategoría y el monto correspondiente.
+","Tables — $-17,753.21",ERROR: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate,1,Incorporación de ejemplos de referencia al prompt
+PENDIENTE,N5,Few-shot,10,"
+Eres un asistente que analiza datos de ventas.
+
+Ejemplos:
+
+Pregunta: ¿Qué subcategoría tiene la mayor ganancia?
+Respuesta: Copiers.
+
+Pregunta: ¿Qué subcategoría tiene la menor cantidad de unidades vendidas?
+Respuesta: Fasteners.
+
+Ahora responde:
+
+Pregunta: ¿Qué subcategoría de productos generó la menor ganancia?
+Indica el nombre de la subcategoría y el monto correspondiente.
+","Tables — $-17,753.21","ERROR: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=180)",1,Incorporación de ejemplos de referencia al prompt

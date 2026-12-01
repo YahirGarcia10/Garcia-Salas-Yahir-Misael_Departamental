@@ -1,0 +1,151 @@
+matricula,necesidad_id,etapa,iteracion,prompt,respuesta_esperada,respuesta_obtenida,acierto,cambio_aplicado
+PENDIENTE,N4,Inicial,1,"
+Eres un asistente especializado en análisis empresarial.
+
+Datos generales de la empresa:
+Total de ventas: $2,326,534.35
+Total de ganancias: $292,296.81
+Margen de ganancia: 12.56%
+
+Pregunta:
+¿Cuál es el total de ventas, ganancias y margen de ganancia
+de la empresa?
+
+Responde indicando los tres indicadores.
+No inventes información.
+","Ventas: $2,326,534.35 | Ganancias: $292,296.81 | Margen: 12.56%","El total de ventas de la empresa es $2,326,534.35, la ganancia es $292,296.81 y el margen de ganancia es 12.56%.",1,Sin cambios; etapa inicial.
+PENDIENTE,N4,Inicial,2,"
+Eres un asistente especializado en análisis empresarial.
+
+Datos generales de la empresa:
+Total de ventas: $2,326,534.35
+Total de ganancias: $292,296.81
+Margen de ganancia: 12.56%
+
+Pregunta:
+¿Cuál es el total de ventas, ganancias y margen de ganancia
+de la empresa?
+
+Responde indicando los tres indicadores.
+No inventes información.
+","Ventas: $2,326,534.35 | Ganancias: $292,296.81 | Margen: 12.56%","El total de ventas de la empresa es $2,326,534.35, la ganancia es $292,296.81 y el monto de la margen de ganancia es 12.56%.",1,Sin cambios; etapa inicial.
+PENDIENTE,N4,Inicial,3,"
+Eres un asistente especializado en análisis empresarial.
+
+Datos generales de la empresa:
+Total de ventas: $2,326,534.35
+Total de ganancias: $292,296.81
+Margen de ganancia: 12.56%
+
+Pregunta:
+¿Cuál es el total de ventas, ganancias y margen de ganancia
+de la empresa?
+
+Responde indicando los tres indicadores.
+No inventes información.
+","Ventas: $2,326,534.35 | Ganancias: $292,296.81 | Margen: 12.56%","El total de ventas de la empresa es $2,326,534.35, la ganancia es $292,296.81 y el monto de la margen de ganancia es 12.56%.",1,Sin cambios; etapa inicial.
+PENDIENTE,N4,Inicial,4,"
+Eres un asistente especializado en análisis empresarial.
+
+Datos generales de la empresa:
+Total de ventas: $2,326,534.35
+Total de ganancias: $292,296.81
+Margen de ganancia: 12.56%
+
+Pregunta:
+¿Cuál es el total de ventas, ganancias y margen de ganancia
+de la empresa?
+
+Responde indicando los tres indicadores.
+No inventes información.
+","Ventas: $2,326,534.35 | Ganancias: $292,296.81 | Margen: 12.56%","El total de ventas de la empresa es $2,326,534.35, la ganancia es $292,296.81 y el margen de ganancia es 12.56%.",0,Sin cambios; etapa inicial.
+PENDIENTE,N4,Inicial,5,"
+Eres un asistente especializado en análisis empresarial.
+
+Datos generales de la empresa:
+Total de ventas: $2,326,534.35
+Total de ganancias: $292,296.81
+Margen de ganancia: 12.56%
+
+Pregunta:
+¿Cuál es el total de ventas, ganancias y margen de ganancia
+de la empresa?
+
+Responde indicando los tres indicadores.
+No inventes información.
+","Ventas: $2,326,534.35 | Ganancias: $292,296.81 | Margen: 12.56%","El total de ventas de la empresa es $2,326,534.35, la ganancia es $292,296.81 y el margen de ganancia es 12.56%.",1,Sin cambios; etapa inicial.
+PENDIENTE,N4,Inicial,6,"
+Eres un asistente especializado en análisis empresarial.
+
+Datos generales de la empresa:
+Total de ventas: $2,326,534.35
+Total de ganancias: $292,296.81
+Margen de ganancia: 12.56%
+
+Pregunta:
+¿Cuál es el total de ventas, ganancias y margen de ganancia
+de la empresa?
+
+Responde indicando los tres indicadores.
+No inventes información.
+","Ventas: $2,326,534.35 | Ganancias: $292,296.81 | Margen: 12.56%","El total de ventas de la empresa es $2,326,534.35, la ganancia es $292,296.81 y el monto de la margen de ganancia es 12.56%.",1,Sin cambios; etapa inicial.
+PENDIENTE,N4,Inicial,7,"
+Eres un asistente especializado en análisis empresarial.
+
+Datos generales de la empresa:
+Total de ventas: $2,326,534.35
+Total de ganancias: $292,296.81
+Margen de ganancia: 12.56%
+
+Pregunta:
+¿Cuál es el total de ventas, ganancias y margen de ganancia
+de la empresa?
+
+Responde indicando los tres indicadores.
+No inventes información.
+","Ventas: $2,326,534.35 | Ganancias: $292,296.81 | Margen: 12.56%","El total de ventas de la empresa es $2,326,534.35, la ganancia es $292,296.81 y el margen de ganancia es 12.56%.",1,Sin cambios; etapa inicial.
+PENDIENTE,N4,Inicial,8,"
+Eres un asistente especializado en análisis empresarial.
+
+Datos generales de la empresa:
+Total de ventas: $2,326,534.35
+Total de ganancias: $292,296.81
+Margen de ganancia: 12.56%
+
+Pregunta:
+¿Cuál es el total de ventas, ganancias y margen de ganancia
+de la empresa?
+
+Responde indicando los tres indicadores.
+No inventes información.
+","Ventas: $2,326,534.35 | Ganancias: $292,296.81 | Margen: 12.56%","El total de ventas de la empresa es $2,326,534.35, la ganancia es $292,296.81 y el margen de ganancia es 12.56%.",1,Sin cambios; etapa inicial.
+PENDIENTE,N4,Inicial,9,"
+Eres un asistente especializado en análisis empresarial.
+
+Datos generales de la empresa:
+Total de ventas: $2,326,534.35
+Total de ganancias: $292,296.81
+Margen de ganancia: 12.56%
+
+Pregunta:
+¿Cuál es el total de ventas, ganancias y margen de ganancia
+de la empresa?
+
+Responde indicando los tres indicadores.
+No inventes información.
+","Ventas: $2,326,534.35 | Ganancias: $292,296.81 | Margen: 12.56%","El total de ventas de la empresa es $2,326,534.35, la ganancia es $292,296.81 y el margen de ganancia es 12.56%.",1,Sin cambios; etapa inicial.
+PENDIENTE,N4,Inicial,10,"
+Eres un asistente especializado en análisis empresarial.
+
+Datos generales de la empresa:
+Total de ventas: $2,326,534.35
+Total de ganancias: $292,296.81
+Margen de ganancia: 12.56%
+
+Pregunta:
+¿Cuál es el total de ventas, ganancias y margen de ganancia
+de la empresa?
+
+Responde indicando los tres indicadores.
+No inventes información.
+","Ventas: $2,326,534.35 | Ganancias: $292,296.81 | Margen: 12.56%","El total de ventas de la empresa es $2,326,534.35, la ganancia es $292,296.81 y el margen de ganancia es 12.56%.",1,Sin cambios; etapa inicial.

@@ -1,0 +1,121 @@
+matricula,necesidad_id,etapa,iteracion,prompt,respuesta_esperada,respuesta_obtenida,acierto,cambio_aplicado
+PENDIENTE,N5,Harness,1,"
+    Analiza la información proporcionada y responde:
+    ¿Qué subcategoría de productos generó la menor ganancia?
+
+    Indica el nombre y el monto correspondiente.
+    
+    CONTEXTO:
+    
+    Subcategoría con menor ganancia: Tables
+    Ganancia: $-17,753.21
+    
+    ","Tables — $-17,753.21","Basándome en la información proporcionada, la subcategoría con menor ganancia es ""Tables"". La ganancia de $-17,753.21 se refiere a los productos de la categoría ""Tables"".",1,"Flujo automatizado de análisis, generación y registro de resultados"
+PENDIENTE,N5,Harness,2,"
+    Analiza la información proporcionada y responde:
+    ¿Qué subcategoría de productos generó la menor ganancia?
+
+    Indica el nombre y el monto correspondiente.
+    
+    CONTEXTO:
+    
+    Subcategoría con menor ganancia: Tables
+    Ganancia: $-17,753.21
+    
+    ","Tables — $-17,753.21","Basándome en la información proporcionada, la subcategoría con menor ganancia es ""Tables"". La ganancia de $-17,753.21 corresponde a la categoría ""Tables"".",1,"Flujo automatizado de análisis, generación y registro de resultados"
+PENDIENTE,N5,Harness,3,"
+    Analiza la información proporcionada y responde:
+    ¿Qué subcategoría de productos generó la menor ganancia?
+
+    Indica el nombre y el monto correspondiente.
+    
+    CONTEXTO:
+    
+    Subcategoría con menor ganancia: Tables
+    Ganancia: $-17,753.21
+    
+    ","Tables — $-17,753.21","Basándome en la información proporcionada, la subcategoría con menor ganancia es ""Tables"". La ganancia para esta categoría es $-17,753.21.",1,"Flujo automatizado de análisis, generación y registro de resultados"
+PENDIENTE,N5,Harness,4,"
+    Analiza la información proporcionada y responde:
+    ¿Qué subcategoría de productos generó la menor ganancia?
+
+    Indica el nombre y el monto correspondiente.
+    
+    CONTEXTO:
+    
+    Subcategoría con menor ganancia: Tables
+    Ganancia: $-17,753.21
+    
+    ","Tables — $-17,753.21","Basándome en la información proporcionada, la subcategoría con menor ganancia es ""Tables"". La ganancia para esta categoría es $-17,753.21.",1,"Flujo automatizado de análisis, generación y registro de resultados"
+PENDIENTE,N5,Harness,5,"
+    Analiza la información proporcionada y responde:
+    ¿Qué subcategoría de productos generó la menor ganancia?
+
+    Indica el nombre y el monto correspondiente.
+    
+    CONTEXTO:
+    
+    Subcategoría con menor ganancia: Tables
+    Ganancia: $-17,753.21
+    
+    ","Tables — $-17,753.21","Basándome en la información proporcionada, la subcategoría con menor ganancia es ""Tables"". La ganancia para esta categoría es $-17,753.21.",1,"Flujo automatizado de análisis, generación y registro de resultados"
+PENDIENTE,N5,Harness,6,"
+    Analiza la información proporcionada y responde:
+    ¿Qué subcategoría de productos generó la menor ganancia?
+
+    Indica el nombre y el monto correspondiente.
+    
+    CONTEXTO:
+    
+    Subcategoría con menor ganancia: Tables
+    Ganancia: $-17,753.21
+    
+    ","Tables — $-17,753.21","Basándome en la información proporcionada, la subcategoría con menor ganancia es ""Tables"". La ganancia de $-17,753.21 se refiere a los productos de la categoría ""Tables"".",1,"Flujo automatizado de análisis, generación y registro de resultados"
+PENDIENTE,N5,Harness,7,"
+    Analiza la información proporcionada y responde:
+    ¿Qué subcategoría de productos generó la menor ganancia?
+
+    Indica el nombre y el monto correspondiente.
+    
+    CONTEXTO:
+    
+    Subcategoría con menor ganancia: Tables
+    Ganancia: $-17,753.21
+    
+    ","Tables — $-17,753.21","Basándome en la información proporcionada, la subcategoría con menor ganancia es ""Tables"". La ganancia para esta subcategoría es $-17,753.21.",1,"Flujo automatizado de análisis, generación y registro de resultados"
+PENDIENTE,N5,Harness,8,"
+    Analiza la información proporcionada y responde:
+    ¿Qué subcategoría de productos generó la menor ganancia?
+
+    Indica el nombre y el monto correspondiente.
+    
+    CONTEXTO:
+    
+    Subcategoría con menor ganancia: Tables
+    Ganancia: $-17,753.21
+    
+    ","Tables — $-17,753.21","Basándome en la información proporcionada, la subcategoría con menor ganancia es ""Tables"". La ganancia de $-17,753.21 se refiere a los productos de la categoría ""Tables"".",1,"Flujo automatizado de análisis, generación y registro de resultados"
+PENDIENTE,N5,Harness,9,"
+    Analiza la información proporcionada y responde:
+    ¿Qué subcategoría de productos generó la menor ganancia?
+
+    Indica el nombre y el monto correspondiente.
+    
+    CONTEXTO:
+    
+    Subcategoría con menor ganancia: Tables
+    Ganancia: $-17,753.21
+    
+    ","Tables — $-17,753.21","Basándome en la información proporcionada, la subcategoría con menor ganancia es ""Tables"". La ganancia de $-17,753.21 se refiere a los productos de la categoría ""Tables"".",1,"Flujo automatizado de análisis, generación y registro de resultados"
+PENDIENTE,N5,Harness,10,"
+    Analiza la información proporcionada y responde:
+    ¿Qué subcategoría de productos generó la menor ganancia?
+
+    Indica el nombre y el monto correspondiente.
+    
+    CONTEXTO:
+    
+    Subcategoría con menor ganancia: Tables
+    Ganancia: $-17,753.21
+    
+    ","Tables — $-17,753.21","Basándome en la información proporcionada, la subcategoría con menor ganancia es ""Tables"". La ganancia para esta categoría es $-17,753.21.",1,"Flujo automatizado de análisis, generación y registro de resultados"

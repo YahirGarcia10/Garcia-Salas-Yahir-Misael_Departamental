@@ -1,0 +1,151 @@
+matricula,necesidad_id,etapa,iteracion,prompt,respuesta_esperada,respuesta_obtenida,acierto,cambio_aplicado
+PENDIENTE,N4,RAG,1,"
+Responde utilizando únicamente el contexto proporcionado.
+Si algún dato no aparece, indícalo.
+
+CONTEXTO:
+
+Información recuperada del conjunto de datos Superstore:
+Ventas totales: $2,326,534.35
+Ganancia total: $292,296.81
+Margen de ganancia: 12.56%
+
+
+PREGUNTA:
+¿Cuáles son las ventas totales, la ganancia total y el margen de ganancia de la empresa? Explica brevemente.
+","Ventas totales: $2,326,534.35; ganancia total: $292,296.81; margen de ganancia: 12.56%.","Las ventas totales de la empresa son $2,326,534.35, la ganancia total es $292,296.81, y el margen de ganancia es 12.56%.",1,Contexto recuperado con métricas calculadas desde el dataset
+PENDIENTE,N4,RAG,2,"
+Responde utilizando únicamente el contexto proporcionado.
+Si algún dato no aparece, indícalo.
+
+CONTEXTO:
+
+Información recuperada del conjunto de datos Superstore:
+Ventas totales: $2,326,534.35
+Ganancia total: $292,296.81
+Margen de ganancia: 12.56%
+
+
+PREGUNTA:
+¿Cuáles son las ventas totales, la ganancia total y el margen de ganancia de la empresa? Explica brevemente.
+","Ventas totales: $2,326,534.35; ganancia total: $292,296.81; margen de ganancia: 12.56%.","Las ventas totales de la empresa son $2,326,534.35, la ganancia total es $292,296.81, y el margen de ganancia es 12.56%.",0,Contexto recuperado con métricas calculadas desde el dataset
+PENDIENTE,N4,RAG,3,"
+Responde utilizando únicamente el contexto proporcionado.
+Si algún dato no aparece, indícalo.
+
+CONTEXTO:
+
+Información recuperada del conjunto de datos Superstore:
+Ventas totales: $2,326,534.35
+Ganancia total: $292,296.81
+Margen de ganancia: 12.56%
+
+
+PREGUNTA:
+¿Cuáles son las ventas totales, la ganancia total y el margen de ganancia de la empresa? Explica brevemente.
+","Ventas totales: $2,326,534.35; ganancia total: $292,296.81; margen de ganancia: 12.56%.","Las ventas totales de la empresa son $2,326,534.35, la ganancia total es $292,296.81, y el margen de ganancia es 12.56%.",0,Contexto recuperado con métricas calculadas desde el dataset
+PENDIENTE,N4,RAG,4,"
+Responde utilizando únicamente el contexto proporcionado.
+Si algún dato no aparece, indícalo.
+
+CONTEXTO:
+
+Información recuperada del conjunto de datos Superstore:
+Ventas totales: $2,326,534.35
+Ganancia total: $292,296.81
+Margen de ganancia: 12.56%
+
+
+PREGUNTA:
+¿Cuáles son las ventas totales, la ganancia total y el margen de ganancia de la empresa? Explica brevemente.
+","Ventas totales: $2,326,534.35; ganancia total: $292,296.81; margen de ganancia: 12.56%.","Las ventas totales de la empresa son $2,326,534.35, la ganancia total es $292,296.81 y el margen de ganancia es 12.56%.",1,Contexto recuperado con métricas calculadas desde el dataset
+PENDIENTE,N4,RAG,5,"
+Responde utilizando únicamente el contexto proporcionado.
+Si algún dato no aparece, indícalo.
+
+CONTEXTO:
+
+Información recuperada del conjunto de datos Superstore:
+Ventas totales: $2,326,534.35
+Ganancia total: $292,296.81
+Margen de ganancia: 12.56%
+
+
+PREGUNTA:
+¿Cuáles son las ventas totales, la ganancia total y el margen de ganancia de la empresa? Explica brevemente.
+","Ventas totales: $2,326,534.35; ganancia total: $292,296.81; margen de ganancia: 12.56%.","Las ventas totales de la empresa son $2,326,534.35, la ganancia total es $292,296.81, y el margen de ganancia es 12.56%.",0,Contexto recuperado con métricas calculadas desde el dataset
+PENDIENTE,N4,RAG,6,"
+Responde utilizando únicamente el contexto proporcionado.
+Si algún dato no aparece, indícalo.
+
+CONTEXTO:
+
+Información recuperada del conjunto de datos Superstore:
+Ventas totales: $2,326,534.35
+Ganancia total: $292,296.81
+Margen de ganancia: 12.56%
+
+
+PREGUNTA:
+¿Cuáles son las ventas totales, la ganancia total y el margen de ganancia de la empresa? Explica brevemente.
+","Ventas totales: $2,326,534.35; ganancia total: $292,296.81; margen de ganancia: 12.56%.","Las ventas totales de la empresa son $2,326,534.35, la ganancia total es $292,296.81 y el margen de ganancia es 12.56%.",0,Contexto recuperado con métricas calculadas desde el dataset
+PENDIENTE,N4,RAG,7,"
+Responde utilizando únicamente el contexto proporcionado.
+Si algún dato no aparece, indícalo.
+
+CONTEXTO:
+
+Información recuperada del conjunto de datos Superstore:
+Ventas totales: $2,326,534.35
+Ganancia total: $292,296.81
+Margen de ganancia: 12.56%
+
+
+PREGUNTA:
+¿Cuáles son las ventas totales, la ganancia total y el margen de ganancia de la empresa? Explica brevemente.
+","Ventas totales: $2,326,534.35; ganancia total: $292,296.81; margen de ganancia: 12.56%.","Las ventas totales de la empresa son $2,326,534.35, la ganancia total es $292,296.81 y el margen de ganancia es 12.56%.",0,Contexto recuperado con métricas calculadas desde el dataset
+PENDIENTE,N4,RAG,8,"
+Responde utilizando únicamente el contexto proporcionado.
+Si algún dato no aparece, indícalo.
+
+CONTEXTO:
+
+Información recuperada del conjunto de datos Superstore:
+Ventas totales: $2,326,534.35
+Ganancia total: $292,296.81
+Margen de ganancia: 12.56%
+
+
+PREGUNTA:
+¿Cuáles son las ventas totales, la ganancia total y el margen de ganancia de la empresa? Explica brevemente.
+","Ventas totales: $2,326,534.35; ganancia total: $292,296.81; margen de ganancia: 12.56%.","Las ventas totales de la empresa son $2,326,534.35, la ganancia total es $292,296.81 y el margen de ganancia es 12.56%.",1,Contexto recuperado con métricas calculadas desde el dataset
+PENDIENTE,N4,RAG,9,"
+Responde utilizando únicamente el contexto proporcionado.
+Si algún dato no aparece, indícalo.
+
+CONTEXTO:
+
+Información recuperada del conjunto de datos Superstore:
+Ventas totales: $2,326,534.35
+Ganancia total: $292,296.81
+Margen de ganancia: 12.56%
+
+
+PREGUNTA:
+¿Cuáles son las ventas totales, la ganancia total y el margen de ganancia de la empresa? Explica brevemente.
+","Ventas totales: $2,326,534.35; ganancia total: $292,296.81; margen de ganancia: 12.56%.","Las ventas totales de la empresa son $2,326,534.35, la ganancia total es $292,296.81, y el margen de ganancia es 12.56%.",1,Contexto recuperado con métricas calculadas desde el dataset
+PENDIENTE,N4,RAG,10,"
+Responde utilizando únicamente el contexto proporcionado.
+Si algún dato no aparece, indícalo.
+
+CONTEXTO:
+
+Información recuperada del conjunto de datos Superstore:
+Ventas totales: $2,326,534.35
+Ganancia total: $292,296.81
+Margen de ganancia: 12.56%
+
+
+PREGUNTA:
+¿Cuáles son las ventas totales, la ganancia total y el margen de ganancia de la empresa? Explica brevemente.
+","Ventas totales: $2,326,534.35; ganancia total: $292,296.81; margen de ganancia: 12.56%.","Las ventas totales de la empresa son $2,326,534.35, la ganancia total es $292,296.81 y el margen de ganancia es 12.56%.",1,Contexto recuperado con métricas calculadas desde el dataset

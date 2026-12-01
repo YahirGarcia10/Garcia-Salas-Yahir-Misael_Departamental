@@ -1,0 +1,352 @@
+matricula,necesidad_id,etapa,iteracion,prompt,respuesta_esperada,respuesta_obtenida,acierto,cambio_aplicado
+PENDIENTE,N3,RAG,1,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente la información recuperada del CSV.
+No inventes nombres de productos ni cantidades.
+
+CONTEXTO RECUPERADO:
+Product Name
+Canon imageCLASS 2200 Advanced Copier                                          61599.8240
+Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind    27453.3840
+Cisco TelePresence System EX90 Videoconferencing Unit                          22638.4800
+HON 5400 Series Task Chairs for Big and Tall                                   21870.5760
+GBC DocuBind TL300 Electric Binding System                                     19823.4790
+GBC Ibimaster 500 Manual ProClick Binding System                               19024.5000
+Hewlett Packard LaserJet 3310 Copier                                           18839.6860
+HP Designjet T520 Inkjet Large Format Printer - 24"" Color                      18374.8950
+GBC DocuBind P400 Electric Binding System                                      17965.0680
+High Speed Automatic Electric Letter Opener                                    17030.3120
+Lexmark MX611dhe Monochrome Laser Printer                                      16829.9010
+Martin Yale Chadless Opener Electric Letter Opener                             16656.2000
+Ibico EPK-21 Electric Binding System                                           15875.9160
+Riverside Palais Royal Lawyers Bookcase, Royale Cherry Finish                  15610.9656
+3D Systems Cube Printer, 2nd Generation, Magenta                               14299.8900
+Samsung Galaxy Mega 6.3                                                        13943.6680
+Bretford Rectangular Conference Table Tops                                     13565.5715
+Apple iPhone 5                                                                 12996.6000
+Global Troy Executive Leather Low-Back Tilter                                  12975.3820
+Global Deluxe High-Back Manager's Chair                                        12325.7500
+
+PREGUNTA:
+¿Qué producto generó las mayores ventas?
+
+Responde únicamente con el nombre completo del producto
+y el monto total de ventas.
+","Canon imageCLASS 2200 Advanced Copier — $61,599.82",Canon imageCLASS 2200 Advanced Copier 61599.8240,1,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).
+PENDIENTE,N3,RAG,2,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente la información recuperada del CSV.
+No inventes nombres de productos ni cantidades.
+
+CONTEXTO RECUPERADO:
+Product Name
+Canon imageCLASS 2200 Advanced Copier                                          61599.8240
+Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind    27453.3840
+Cisco TelePresence System EX90 Videoconferencing Unit                          22638.4800
+HON 5400 Series Task Chairs for Big and Tall                                   21870.5760
+GBC DocuBind TL300 Electric Binding System                                     19823.4790
+GBC Ibimaster 500 Manual ProClick Binding System                               19024.5000
+Hewlett Packard LaserJet 3310 Copier                                           18839.6860
+HP Designjet T520 Inkjet Large Format Printer - 24"" Color                      18374.8950
+GBC DocuBind P400 Electric Binding System                                      17965.0680
+High Speed Automatic Electric Letter Opener                                    17030.3120
+Lexmark MX611dhe Monochrome Laser Printer                                      16829.9010
+Martin Yale Chadless Opener Electric Letter Opener                             16656.2000
+Ibico EPK-21 Electric Binding System                                           15875.9160
+Riverside Palais Royal Lawyers Bookcase, Royale Cherry Finish                  15610.9656
+3D Systems Cube Printer, 2nd Generation, Magenta                               14299.8900
+Samsung Galaxy Mega 6.3                                                        13943.6680
+Bretford Rectangular Conference Table Tops                                     13565.5715
+Apple iPhone 5                                                                 12996.6000
+Global Troy Executive Leather Low-Back Tilter                                  12975.3820
+Global Deluxe High-Back Manager's Chair                                        12325.7500
+
+PREGUNTA:
+¿Qué producto generó las mayores ventas?
+
+Responde únicamente con el nombre completo del producto
+y el monto total de ventas.
+","Canon imageCLASS 2200 Advanced Copier — $61,599.82",Canon imageCLASS 2200 Advanced Copier 61599.8240,1,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).
+PENDIENTE,N3,RAG,3,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente la información recuperada del CSV.
+No inventes nombres de productos ni cantidades.
+
+CONTEXTO RECUPERADO:
+Product Name
+Canon imageCLASS 2200 Advanced Copier                                          61599.8240
+Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind    27453.3840
+Cisco TelePresence System EX90 Videoconferencing Unit                          22638.4800
+HON 5400 Series Task Chairs for Big and Tall                                   21870.5760
+GBC DocuBind TL300 Electric Binding System                                     19823.4790
+GBC Ibimaster 500 Manual ProClick Binding System                               19024.5000
+Hewlett Packard LaserJet 3310 Copier                                           18839.6860
+HP Designjet T520 Inkjet Large Format Printer - 24"" Color                      18374.8950
+GBC DocuBind P400 Electric Binding System                                      17965.0680
+High Speed Automatic Electric Letter Opener                                    17030.3120
+Lexmark MX611dhe Monochrome Laser Printer                                      16829.9010
+Martin Yale Chadless Opener Electric Letter Opener                             16656.2000
+Ibico EPK-21 Electric Binding System                                           15875.9160
+Riverside Palais Royal Lawyers Bookcase, Royale Cherry Finish                  15610.9656
+3D Systems Cube Printer, 2nd Generation, Magenta                               14299.8900
+Samsung Galaxy Mega 6.3                                                        13943.6680
+Bretford Rectangular Conference Table Tops                                     13565.5715
+Apple iPhone 5                                                                 12996.6000
+Global Troy Executive Leather Low-Back Tilter                                  12975.3820
+Global Deluxe High-Back Manager's Chair                                        12325.7500
+
+PREGUNTA:
+¿Qué producto generó las mayores ventas?
+
+Responde únicamente con el nombre completo del producto
+y el monto total de ventas.
+","Canon imageCLASS 2200 Advanced Copier — $61,599.82",Canon imageCLASS 2200 Advanced Copier 61599.8240,1,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).
+PENDIENTE,N3,RAG,4,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente la información recuperada del CSV.
+No inventes nombres de productos ni cantidades.
+
+CONTEXTO RECUPERADO:
+Product Name
+Canon imageCLASS 2200 Advanced Copier                                          61599.8240
+Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind    27453.3840
+Cisco TelePresence System EX90 Videoconferencing Unit                          22638.4800
+HON 5400 Series Task Chairs for Big and Tall                                   21870.5760
+GBC DocuBind TL300 Electric Binding System                                     19823.4790
+GBC Ibimaster 500 Manual ProClick Binding System                               19024.5000
+Hewlett Packard LaserJet 3310 Copier                                           18839.6860
+HP Designjet T520 Inkjet Large Format Printer - 24"" Color                      18374.8950
+GBC DocuBind P400 Electric Binding System                                      17965.0680
+High Speed Automatic Electric Letter Opener                                    17030.3120
+Lexmark MX611dhe Monochrome Laser Printer                                      16829.9010
+Martin Yale Chadless Opener Electric Letter Opener                             16656.2000
+Ibico EPK-21 Electric Binding System                                           15875.9160
+Riverside Palais Royal Lawyers Bookcase, Royale Cherry Finish                  15610.9656
+3D Systems Cube Printer, 2nd Generation, Magenta                               14299.8900
+Samsung Galaxy Mega 6.3                                                        13943.6680
+Bretford Rectangular Conference Table Tops                                     13565.5715
+Apple iPhone 5                                                                 12996.6000
+Global Troy Executive Leather Low-Back Tilter                                  12975.3820
+Global Deluxe High-Back Manager's Chair                                        12325.7500
+
+PREGUNTA:
+¿Qué producto generó las mayores ventas?
+
+Responde únicamente con el nombre completo del producto
+y el monto total de ventas.
+","Canon imageCLASS 2200 Advanced Copier — $61,599.82",Canon imageCLASS 2200 Advanced Copier 61599.8240,1,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).
+PENDIENTE,N3,RAG,5,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente la información recuperada del CSV.
+No inventes nombres de productos ni cantidades.
+
+CONTEXTO RECUPERADO:
+Product Name
+Canon imageCLASS 2200 Advanced Copier                                          61599.8240
+Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind    27453.3840
+Cisco TelePresence System EX90 Videoconferencing Unit                          22638.4800
+HON 5400 Series Task Chairs for Big and Tall                                   21870.5760
+GBC DocuBind TL300 Electric Binding System                                     19823.4790
+GBC Ibimaster 500 Manual ProClick Binding System                               19024.5000
+Hewlett Packard LaserJet 3310 Copier                                           18839.6860
+HP Designjet T520 Inkjet Large Format Printer - 24"" Color                      18374.8950
+GBC DocuBind P400 Electric Binding System                                      17965.0680
+High Speed Automatic Electric Letter Opener                                    17030.3120
+Lexmark MX611dhe Monochrome Laser Printer                                      16829.9010
+Martin Yale Chadless Opener Electric Letter Opener                             16656.2000
+Ibico EPK-21 Electric Binding System                                           15875.9160
+Riverside Palais Royal Lawyers Bookcase, Royale Cherry Finish                  15610.9656
+3D Systems Cube Printer, 2nd Generation, Magenta                               14299.8900
+Samsung Galaxy Mega 6.3                                                        13943.6680
+Bretford Rectangular Conference Table Tops                                     13565.5715
+Apple iPhone 5                                                                 12996.6000
+Global Troy Executive Leather Low-Back Tilter                                  12975.3820
+Global Deluxe High-Back Manager's Chair                                        12325.7500
+
+PREGUNTA:
+¿Qué producto generó las mayores ventas?
+
+Responde únicamente con el nombre completo del producto
+y el monto total de ventas.
+","Canon imageCLASS 2200 Advanced Copier — $61,599.82","Canon imageCLASS 2200 Advanced Copier
+61599.8240",1,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).
+PENDIENTE,N3,RAG,6,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente la información recuperada del CSV.
+No inventes nombres de productos ni cantidades.
+
+CONTEXTO RECUPERADO:
+Product Name
+Canon imageCLASS 2200 Advanced Copier                                          61599.8240
+Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind    27453.3840
+Cisco TelePresence System EX90 Videoconferencing Unit                          22638.4800
+HON 5400 Series Task Chairs for Big and Tall                                   21870.5760
+GBC DocuBind TL300 Electric Binding System                                     19823.4790
+GBC Ibimaster 500 Manual ProClick Binding System                               19024.5000
+Hewlett Packard LaserJet 3310 Copier                                           18839.6860
+HP Designjet T520 Inkjet Large Format Printer - 24"" Color                      18374.8950
+GBC DocuBind P400 Electric Binding System                                      17965.0680
+High Speed Automatic Electric Letter Opener                                    17030.3120
+Lexmark MX611dhe Monochrome Laser Printer                                      16829.9010
+Martin Yale Chadless Opener Electric Letter Opener                             16656.2000
+Ibico EPK-21 Electric Binding System                                           15875.9160
+Riverside Palais Royal Lawyers Bookcase, Royale Cherry Finish                  15610.9656
+3D Systems Cube Printer, 2nd Generation, Magenta                               14299.8900
+Samsung Galaxy Mega 6.3                                                        13943.6680
+Bretford Rectangular Conference Table Tops                                     13565.5715
+Apple iPhone 5                                                                 12996.6000
+Global Troy Executive Leather Low-Back Tilter                                  12975.3820
+Global Deluxe High-Back Manager's Chair                                        12325.7500
+
+PREGUNTA:
+¿Qué producto generó las mayores ventas?
+
+Responde únicamente con el nombre completo del producto
+y el monto total de ventas.
+","Canon imageCLASS 2200 Advanced Copier — $61,599.82","Canon imageCLASS 2200 Advanced Copier, 61599.8240",1,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).
+PENDIENTE,N3,RAG,7,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente la información recuperada del CSV.
+No inventes nombres de productos ni cantidades.
+
+CONTEXTO RECUPERADO:
+Product Name
+Canon imageCLASS 2200 Advanced Copier                                          61599.8240
+Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind    27453.3840
+Cisco TelePresence System EX90 Videoconferencing Unit                          22638.4800
+HON 5400 Series Task Chairs for Big and Tall                                   21870.5760
+GBC DocuBind TL300 Electric Binding System                                     19823.4790
+GBC Ibimaster 500 Manual ProClick Binding System                               19024.5000
+Hewlett Packard LaserJet 3310 Copier                                           18839.6860
+HP Designjet T520 Inkjet Large Format Printer - 24"" Color                      18374.8950
+GBC DocuBind P400 Electric Binding System                                      17965.0680
+High Speed Automatic Electric Letter Opener                                    17030.3120
+Lexmark MX611dhe Monochrome Laser Printer                                      16829.9010
+Martin Yale Chadless Opener Electric Letter Opener                             16656.2000
+Ibico EPK-21 Electric Binding System                                           15875.9160
+Riverside Palais Royal Lawyers Bookcase, Royale Cherry Finish                  15610.9656
+3D Systems Cube Printer, 2nd Generation, Magenta                               14299.8900
+Samsung Galaxy Mega 6.3                                                        13943.6680
+Bretford Rectangular Conference Table Tops                                     13565.5715
+Apple iPhone 5                                                                 12996.6000
+Global Troy Executive Leather Low-Back Tilter                                  12975.3820
+Global Deluxe High-Back Manager's Chair                                        12325.7500
+
+PREGUNTA:
+¿Qué producto generó las mayores ventas?
+
+Responde únicamente con el nombre completo del producto
+y el monto total de ventas.
+","Canon imageCLASS 2200 Advanced Copier — $61,599.82","Canon imageCLASS 2200 Advanced Copier, 61599.8240",1,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).
+PENDIENTE,N3,RAG,8,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente la información recuperada del CSV.
+No inventes nombres de productos ni cantidades.
+
+CONTEXTO RECUPERADO:
+Product Name
+Canon imageCLASS 2200 Advanced Copier                                          61599.8240
+Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind    27453.3840
+Cisco TelePresence System EX90 Videoconferencing Unit                          22638.4800
+HON 5400 Series Task Chairs for Big and Tall                                   21870.5760
+GBC DocuBind TL300 Electric Binding System                                     19823.4790
+GBC Ibimaster 500 Manual ProClick Binding System                               19024.5000
+Hewlett Packard LaserJet 3310 Copier                                           18839.6860
+HP Designjet T520 Inkjet Large Format Printer - 24"" Color                      18374.8950
+GBC DocuBind P400 Electric Binding System                                      17965.0680
+High Speed Automatic Electric Letter Opener                                    17030.3120
+Lexmark MX611dhe Monochrome Laser Printer                                      16829.9010
+Martin Yale Chadless Opener Electric Letter Opener                             16656.2000
+Ibico EPK-21 Electric Binding System                                           15875.9160
+Riverside Palais Royal Lawyers Bookcase, Royale Cherry Finish                  15610.9656
+3D Systems Cube Printer, 2nd Generation, Magenta                               14299.8900
+Samsung Galaxy Mega 6.3                                                        13943.6680
+Bretford Rectangular Conference Table Tops                                     13565.5715
+Apple iPhone 5                                                                 12996.6000
+Global Troy Executive Leather Low-Back Tilter                                  12975.3820
+Global Deluxe High-Back Manager's Chair                                        12325.7500
+
+PREGUNTA:
+¿Qué producto generó las mayores ventas?
+
+Responde únicamente con el nombre completo del producto
+y el monto total de ventas.
+","Canon imageCLASS 2200 Advanced Copier — $61,599.82","Canon imageCLASS 2200 Advanced Copier, 61599.8240",1,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).
+PENDIENTE,N3,RAG,9,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente la información recuperada del CSV.
+No inventes nombres de productos ni cantidades.
+
+CONTEXTO RECUPERADO:
+Product Name
+Canon imageCLASS 2200 Advanced Copier                                          61599.8240
+Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind    27453.3840
+Cisco TelePresence System EX90 Videoconferencing Unit                          22638.4800
+HON 5400 Series Task Chairs for Big and Tall                                   21870.5760
+GBC DocuBind TL300 Electric Binding System                                     19823.4790
+GBC Ibimaster 500 Manual ProClick Binding System                               19024.5000
+Hewlett Packard LaserJet 3310 Copier                                           18839.6860
+HP Designjet T520 Inkjet Large Format Printer - 24"" Color                      18374.8950
+GBC DocuBind P400 Electric Binding System                                      17965.0680
+High Speed Automatic Electric Letter Opener                                    17030.3120
+Lexmark MX611dhe Monochrome Laser Printer                                      16829.9010
+Martin Yale Chadless Opener Electric Letter Opener                             16656.2000
+Ibico EPK-21 Electric Binding System                                           15875.9160
+Riverside Palais Royal Lawyers Bookcase, Royale Cherry Finish                  15610.9656
+3D Systems Cube Printer, 2nd Generation, Magenta                               14299.8900
+Samsung Galaxy Mega 6.3                                                        13943.6680
+Bretford Rectangular Conference Table Tops                                     13565.5715
+Apple iPhone 5                                                                 12996.6000
+Global Troy Executive Leather Low-Back Tilter                                  12975.3820
+Global Deluxe High-Back Manager's Chair                                        12325.7500
+
+PREGUNTA:
+¿Qué producto generó las mayores ventas?
+
+Responde únicamente con el nombre completo del producto
+y el monto total de ventas.
+","Canon imageCLASS 2200 Advanced Copier — $61,599.82",Canon imageCLASS 2200 Advanced Copier 61599.8240,1,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).
+PENDIENTE,N3,RAG,10,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente la información recuperada del CSV.
+No inventes nombres de productos ni cantidades.
+
+CONTEXTO RECUPERADO:
+Product Name
+Canon imageCLASS 2200 Advanced Copier                                          61599.8240
+Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind    27453.3840
+Cisco TelePresence System EX90 Videoconferencing Unit                          22638.4800
+HON 5400 Series Task Chairs for Big and Tall                                   21870.5760
+GBC DocuBind TL300 Electric Binding System                                     19823.4790
+GBC Ibimaster 500 Manual ProClick Binding System                               19024.5000
+Hewlett Packard LaserJet 3310 Copier                                           18839.6860
+HP Designjet T520 Inkjet Large Format Printer - 24"" Color                      18374.8950
+GBC DocuBind P400 Electric Binding System                                      17965.0680
+High Speed Automatic Electric Letter Opener                                    17030.3120
+Lexmark MX611dhe Monochrome Laser Printer                                      16829.9010
+Martin Yale Chadless Opener Electric Letter Opener                             16656.2000
+Ibico EPK-21 Electric Binding System                                           15875.9160
+Riverside Palais Royal Lawyers Bookcase, Royale Cherry Finish                  15610.9656
+3D Systems Cube Printer, 2nd Generation, Magenta                               14299.8900
+Samsung Galaxy Mega 6.3                                                        13943.6680
+Bretford Rectangular Conference Table Tops                                     13565.5715
+Apple iPhone 5                                                                 12996.6000
+Global Troy Executive Leather Low-Back Tilter                                  12975.3820
+Global Deluxe High-Back Manager's Chair                                        12325.7500
+
+PREGUNTA:
+¿Qué producto generó las mayores ventas?
+
+Responde únicamente con el nombre completo del producto
+y el monto total de ventas.
+","Canon imageCLASS 2200 Advanced Copier — $61,599.82","Canon imageCLASS 2200 Advanced Copier, Cisco TelePresence System EX90 Videoconferencing Unit",0,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).

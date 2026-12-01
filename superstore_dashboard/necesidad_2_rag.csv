@@ -1,0 +1,191 @@
+matricula,necesidad_id,etapa,iteracion,prompt,respuesta_esperada,respuesta_obtenida,acierto,cambio_aplicado
+PENDIENTE,N2,RAG,1,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente la información recuperada del CSV.
+No inventes regiones ni cantidades.
+
+CONTEXTO RECUPERADO:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+PREGUNTA:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",West,1,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).
+PENDIENTE,N2,RAG,2,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente la información recuperada del CSV.
+No inventes regiones ni cantidades.
+
+CONTEXTO RECUPERADO:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+PREGUNTA:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",West,1,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).
+PENDIENTE,N2,RAG,3,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente la información recuperada del CSV.
+No inventes regiones ni cantidades.
+
+CONTEXTO RECUPERADO:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+PREGUNTA:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",West,1,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).
+PENDIENTE,N2,RAG,4,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente la información recuperada del CSV.
+No inventes regiones ni cantidades.
+
+CONTEXTO RECUPERADO:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+PREGUNTA:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",West,1,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).
+PENDIENTE,N2,RAG,5,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente la información recuperada del CSV.
+No inventes regiones ni cantidades.
+
+CONTEXTO RECUPERADO:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+PREGUNTA:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",West,1,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).
+PENDIENTE,N2,RAG,6,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente la información recuperada del CSV.
+No inventes regiones ni cantidades.
+
+CONTEXTO RECUPERADO:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+PREGUNTA:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",West,1,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).
+PENDIENTE,N2,RAG,7,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente la información recuperada del CSV.
+No inventes regiones ni cantidades.
+
+CONTEXTO RECUPERADO:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+PREGUNTA:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",West 110798.8170,1,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).
+PENDIENTE,N2,RAG,8,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente la información recuperada del CSV.
+No inventes regiones ni cantidades.
+
+CONTEXTO RECUPERADO:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+PREGUNTA:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",West 110798.8170,1,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).
+PENDIENTE,N2,RAG,9,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente la información recuperada del CSV.
+No inventes regiones ni cantidades.
+
+CONTEXTO RECUPERADO:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+PREGUNTA:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",West 110798.8170,1,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).
+PENDIENTE,N2,RAG,10,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente la información recuperada del CSV.
+No inventes regiones ni cantidades.
+
+CONTEXTO RECUPERADO:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+PREGUNTA:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",West,1,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).

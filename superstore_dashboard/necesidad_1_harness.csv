@@ -1,0 +1,167 @@
+matricula,necesidad_id,etapa,iteracion,prompt,respuesta_esperada,respuesta_obtenida,acierto,cambio_aplicado
+PENDIENTE,N1,Harness,1,"
+    Eres un asistente de análisis empresarial.
+    Utiliza únicamente los datos proporcionados.
+    No inventes información.
+
+    DATOS:
+    Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+    PREGUNTA:
+    ¿Qué categoría generó las mayores ventas?
+
+    Responde con la categoría y el monto total.
+    ","Technology — $839,893.28","Office Supplies: 731893.3140
+Furniture: 754747.7613",0,"Se integró un harness para coordinar datos, modelo y ejecución."
+PENDIENTE,N1,Harness,2,"
+    Eres un asistente de análisis empresarial.
+    Utiliza únicamente los datos proporcionados.
+    No inventes información.
+
+    DATOS:
+    Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+    PREGUNTA:
+    ¿Qué categoría generó las mayores ventas?
+
+    Responde con la categoría y el monto total.
+    ","Technology — $839,893.28","Office Supplies: 731893.3140
+Furniture: 754747.7613",0,"Se integró un harness para coordinar datos, modelo y ejecución."
+PENDIENTE,N1,Harness,3,"
+    Eres un asistente de análisis empresarial.
+    Utiliza únicamente los datos proporcionados.
+    No inventes información.
+
+    DATOS:
+    Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+    PREGUNTA:
+    ¿Qué categoría generó las mayores ventas?
+
+    Responde con la categoría y el monto total.
+    ","Technology — $839,893.28","Office Supplies: 731893.3140
+Furniture: 754747.7613",0,"Se integró un harness para coordinar datos, modelo y ejecución."
+PENDIENTE,N1,Harness,4,"
+    Eres un asistente de análisis empresarial.
+    Utiliza únicamente los datos proporcionados.
+    No inventes información.
+
+    DATOS:
+    Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+    PREGUNTA:
+    ¿Qué categoría generó las mayores ventas?
+
+    Responde con la categoría y el monto total.
+    ","Technology — $839,893.28","Technology: 839893.2790
+Office Supplies: 731893.3140",1,"Se integró un harness para coordinar datos, modelo y ejecución."
+PENDIENTE,N1,Harness,5,"
+    Eres un asistente de análisis empresarial.
+    Utiliza únicamente los datos proporcionados.
+    No inventes información.
+
+    DATOS:
+    Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+    PREGUNTA:
+    ¿Qué categoría generó las mayores ventas?
+
+    Responde con la categoría y el monto total.
+    ","Technology — $839,893.28",Office Supplies: 731893.3140 USD,0,"Se integró un harness para coordinar datos, modelo y ejecución."
+PENDIENTE,N1,Harness,6,"
+    Eres un asistente de análisis empresarial.
+    Utiliza únicamente los datos proporcionados.
+    No inventes información.
+
+    DATOS:
+    Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+    PREGUNTA:
+    ¿Qué categoría generó las mayores ventas?
+
+    Responde con la categoría y el monto total.
+    ","Technology — $839,893.28","Office Supplies: 731893.3140
+Furniture: 754747.7613",0,"Se integró un harness para coordinar datos, modelo y ejecución."
+PENDIENTE,N1,Harness,7,"
+    Eres un asistente de análisis empresarial.
+    Utiliza únicamente los datos proporcionados.
+    No inventes información.
+
+    DATOS:
+    Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+    PREGUNTA:
+    ¿Qué categoría generó las mayores ventas?
+
+    Responde con la categoría y el monto total.
+    ","Technology — $839,893.28",Office Supplies: 731893.3140 USD,0,"Se integró un harness para coordinar datos, modelo y ejecución."
+PENDIENTE,N1,Harness,8,"
+    Eres un asistente de análisis empresarial.
+    Utiliza únicamente los datos proporcionados.
+    No inventes información.
+
+    DATOS:
+    Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+    PREGUNTA:
+    ¿Qué categoría generó las mayores ventas?
+
+    Responde con la categoría y el monto total.
+    ","Technology — $839,893.28",Office Supplies: 731893.3140 USD,0,"Se integró un harness para coordinar datos, modelo y ejecución."
+PENDIENTE,N1,Harness,9,"
+    Eres un asistente de análisis empresarial.
+    Utiliza únicamente los datos proporcionados.
+    No inventes información.
+
+    DATOS:
+    Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+    PREGUNTA:
+    ¿Qué categoría generó las mayores ventas?
+
+    Responde con la categoría y el monto total.
+    ","Technology — $839,893.28","Office Supplies: 731893.3140
+Furniture: 754747.7613",0,"Se integró un harness para coordinar datos, modelo y ejecución."
+PENDIENTE,N1,Harness,10,"
+    Eres un asistente de análisis empresarial.
+    Utiliza únicamente los datos proporcionados.
+    No inventes información.
+
+    DATOS:
+    Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+    PREGUNTA:
+    ¿Qué categoría generó las mayores ventas?
+
+    Responde con la categoría y el monto total.
+    ","Technology — $839,893.28","Furniture: 754,747,761.30 USD",0,"Se integró un harness para coordinar datos, modelo y ejecución."

@@ -1,0 +1,178 @@
+matricula,necesidad_id,etapa,iteracion,prompt,respuesta_esperada,respuesta_obtenida,acierto,cambio_aplicado
+PENDIENTE,N1,inicial,1,"
+Actúa como un analista de datos comerciales.
+
+Utiliza únicamente la información proporcionada.
+
+Información de ventas por categoría:
+Technology: $839,893.28
+Furniture: $754,747.76
+Office Supplies: $731,893.31
+
+Pregunta:
+¿Qué categoría registra el mayor total de ventas? Indica el nombre de la categoría y el monto total.
+
+Responde en español, de forma breve.
+Indica la categoría y su total de ventas.
+No inventes cifras ni información adicional.
+","Technology — $839,893.28","Technology
+$839,893.28",1,sin cambios
+PENDIENTE,N1,inicial,2,"
+Actúa como un analista de datos comerciales.
+
+Utiliza únicamente la información proporcionada.
+
+Información de ventas por categoría:
+Technology: $839,893.28
+Furniture: $754,747.76
+Office Supplies: $731,893.31
+
+Pregunta:
+¿Qué categoría registra el mayor total de ventas? Indica el nombre de la categoría y el monto total.
+
+Responde en español, de forma breve.
+Indica la categoría y su total de ventas.
+No inventes cifras ni información adicional.
+","Technology — $839,893.28","Furniture registra el mayor total de ventas con $754,747.76.",1,sin cambios
+PENDIENTE,N1,inicial,3,"
+Actúa como un analista de datos comerciales.
+
+Utiliza únicamente la información proporcionada.
+
+Información de ventas por categoría:
+Technology: $839,893.28
+Furniture: $754,747.76
+Office Supplies: $731,893.31
+
+Pregunta:
+¿Qué categoría registra el mayor total de ventas? Indica el nombre de la categoría y el monto total.
+
+Responde en español, de forma breve.
+Indica la categoría y su total de ventas.
+No inventes cifras ni información adicional.
+","Technology — $839,893.28","Furniture registra el mayor total de ventas con $754,747.76.",1,sin cambios
+PENDIENTE,N1,inicial,4,"
+Actúa como un analista de datos comerciales.
+
+Utiliza únicamente la información proporcionada.
+
+Información de ventas por categoría:
+Technology: $839,893.28
+Furniture: $754,747.76
+Office Supplies: $731,893.31
+
+Pregunta:
+¿Qué categoría registra el mayor total de ventas? Indica el nombre de la categoría y el monto total.
+
+Responde en español, de forma breve.
+Indica la categoría y su total de ventas.
+No inventes cifras ni información adicional.
+","Technology — $839,893.28","Furniture registra el mayor total de ventas con $754,747.76.",1,sin cambios
+PENDIENTE,N1,inicial,5,"
+Actúa como un analista de datos comerciales.
+
+Utiliza únicamente la información proporcionada.
+
+Información de ventas por categoría:
+Technology: $839,893.28
+Furniture: $754,747.76
+Office Supplies: $731,893.31
+
+Pregunta:
+¿Qué categoría registra el mayor total de ventas? Indica el nombre de la categoría y el monto total.
+
+Responde en español, de forma breve.
+Indica la categoría y su total de ventas.
+No inventes cifras ni información adicional.
+","Technology — $839,893.28","Furniture registra el mayor total de ventas con $754,747.76.",1,sin cambios
+PENDIENTE,N1,inicial,6,"
+Actúa como un analista de datos comerciales.
+
+Utiliza únicamente la información proporcionada.
+
+Información de ventas por categoría:
+Technology: $839,893.28
+Furniture: $754,747.76
+Office Supplies: $731,893.31
+
+Pregunta:
+¿Qué categoría registra el mayor total de ventas? Indica el nombre de la categoría y el monto total.
+
+Responde en español, de forma breve.
+Indica la categoría y su total de ventas.
+No inventes cifras ni información adicional.
+","Technology — $839,893.28","Technology
+$839,893.28",1,sin cambios
+PENDIENTE,N1,inicial,7,"
+Actúa como un analista de datos comerciales.
+
+Utiliza únicamente la información proporcionada.
+
+Información de ventas por categoría:
+Technology: $839,893.28
+Furniture: $754,747.76
+Office Supplies: $731,893.31
+
+Pregunta:
+¿Qué categoría registra el mayor total de ventas? Indica el nombre de la categoría y el monto total.
+
+Responde en español, de forma breve.
+Indica la categoría y su total de ventas.
+No inventes cifras ni información adicional.
+","Technology — $839,893.28","Furniture registra el mayor total de ventas con $754,747.76.",1,sin cambios
+PENDIENTE,N1,inicial,8,"
+Actúa como un analista de datos comerciales.
+
+Utiliza únicamente la información proporcionada.
+
+Información de ventas por categoría:
+Technology: $839,893.28
+Furniture: $754,747.76
+Office Supplies: $731,893.31
+
+Pregunta:
+¿Qué categoría registra el mayor total de ventas? Indica el nombre de la categoría y el monto total.
+
+Responde en español, de forma breve.
+Indica la categoría y su total de ventas.
+No inventes cifras ni información adicional.
+","Technology — $839,893.28","Furniture registra el mayor total de ventas con $754,747.76.",1,sin cambios
+PENDIENTE,N1,inicial,9,"
+Actúa como un analista de datos comerciales.
+
+Utiliza únicamente la información proporcionada.
+
+Información de ventas por categoría:
+Technology: $839,893.28
+Furniture: $754,747.76
+Office Supplies: $731,893.31
+
+Pregunta:
+¿Qué categoría registra el mayor total de ventas? Indica el nombre de la categoría y el monto total.
+
+Responde en español, de forma breve.
+Indica la categoría y su total de ventas.
+No inventes cifras ni información adicional.
+","Technology — $839,893.28","Furniture registra el mayor total de ventas con $754,747.76.",1,sin cambios
+PENDIENTE,N1,inicial,10,"
+Actúa como un analista de datos comerciales.
+
+Utiliza únicamente la información proporcionada.
+
+Información de ventas por categoría:
+Technology: $839,893.28
+Furniture: $754,747.76
+Office Supplies: $731,893.31
+
+Pregunta:
+¿Qué categoría registra el mayor total de ventas? Indica el nombre de la categoría y el monto total.
+
+Responde en español, de forma breve.
+Indica la categoría y su total de ventas.
+No inventes cifras ni información adicional.
+","Technology — $839,893.28","Technology
+$839,893.28
+Furniture
+$754,747.76
+Office Supplies
+$731,893.31",1,sin cambios

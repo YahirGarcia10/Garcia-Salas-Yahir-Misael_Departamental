@@ -1,0 +1,191 @@
+matricula,necesidad_id,etapa,iteracion,prompt,respuesta_esperada,respuesta_obtenida,acierto,cambio_aplicado
+PENDIENTE,N1,RAG,1,"
+Eres un asistente que analiza información empresarial.
+
+Utiliza exclusivamente el contexto recuperado.
+No inventes categorías ni cantidades.
+Identifica la categoría con mayores ventas.
+
+CONTEXTO RECUPERADO DEL CSV:
+Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+PREGUNTA:
+¿Qué categoría generó las mayores ventas?
+
+Responde únicamente con el nombre de la categoría
+y el monto total de ventas.
+","Technology — $839,893.28","Technology 14,831,100.00",0,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).
+PENDIENTE,N1,RAG,2,"
+Eres un asistente que analiza información empresarial.
+
+Utiliza exclusivamente el contexto recuperado.
+No inventes categorías ni cantidades.
+Identifica la categoría con mayores ventas.
+
+CONTEXTO RECUPERADO DEL CSV:
+Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+PREGUNTA:
+¿Qué categoría generó las mayores ventas?
+
+Responde únicamente con el nombre de la categoría
+y el monto total de ventas.
+","Technology — $839,893.28","Technology 14,217.44",0,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).
+PENDIENTE,N1,RAG,3,"
+Eres un asistente que analiza información empresarial.
+
+Utiliza exclusivamente el contexto recuperado.
+No inventes categorías ni cantidades.
+Identifica la categoría con mayores ventas.
+
+CONTEXTO RECUPERADO DEL CSV:
+Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+PREGUNTA:
+¿Qué categoría generó las mayores ventas?
+
+Responde únicamente con el nombre de la categoría
+y el monto total de ventas.
+","Technology — $839,893.28",Technology 1477951.5187,0,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).
+PENDIENTE,N1,RAG,4,"
+Eres un asistente que analiza información empresarial.
+
+Utiliza exclusivamente el contexto recuperado.
+No inventes categorías ni cantidades.
+Identifica la categoría con mayores ventas.
+
+CONTEXTO RECUPERADO DEL CSV:
+Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+PREGUNTA:
+¿Qué categoría generó las mayores ventas?
+
+Responde únicamente con el nombre de la categoría
+y el monto total de ventas.
+","Technology — $839,893.28",Technology 839893.2790,1,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).
+PENDIENTE,N1,RAG,5,"
+Eres un asistente que analiza información empresarial.
+
+Utiliza exclusivamente el contexto recuperado.
+No inventes categorías ni cantidades.
+Identifica la categoría con mayores ventas.
+
+CONTEXTO RECUPERADO DEL CSV:
+Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+PREGUNTA:
+¿Qué categoría generó las mayores ventas?
+
+Responde únicamente con el nombre de la categoría
+y el monto total de ventas.
+","Technology — $839,893.28","Technology 14,598,156.57",0,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).
+PENDIENTE,N1,RAG,6,"
+Eres un asistente que analiza información empresarial.
+
+Utiliza exclusivamente el contexto recuperado.
+No inventes categorías ni cantidades.
+Identifica la categoría con mayores ventas.
+
+CONTEXTO RECUPERADO DEL CSV:
+Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+PREGUNTA:
+¿Qué categoría generó las mayores ventas?
+
+Responde únicamente con el nombre de la categoría
+y el monto total de ventas.
+","Technology — $839,893.28",Technology 839893.2790,1,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).
+PENDIENTE,N1,RAG,7,"
+Eres un asistente que analiza información empresarial.
+
+Utiliza exclusivamente el contexto recuperado.
+No inventes categorías ni cantidades.
+Identifica la categoría con mayores ventas.
+
+CONTEXTO RECUPERADO DEL CSV:
+Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+PREGUNTA:
+¿Qué categoría generó las mayores ventas?
+
+Responde únicamente con el nombre de la categoría
+y el monto total de ventas.
+","Technology — $839,893.28","Technology 14,515,316.02",0,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).
+PENDIENTE,N1,RAG,8,"
+Eres un asistente que analiza información empresarial.
+
+Utiliza exclusivamente el contexto recuperado.
+No inventes categorías ni cantidades.
+Identifica la categoría con mayores ventas.
+
+CONTEXTO RECUPERADO DEL CSV:
+Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+PREGUNTA:
+¿Qué categoría generó las mayores ventas?
+
+Responde únicamente con el nombre de la categoría
+y el monto total de ventas.
+","Technology — $839,893.28",Technology 1587555.5490,0,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).
+PENDIENTE,N1,RAG,9,"
+Eres un asistente que analiza información empresarial.
+
+Utiliza exclusivamente el contexto recuperado.
+No inventes categorías ni cantidades.
+Identifica la categoría con mayores ventas.
+
+CONTEXTO RECUPERADO DEL CSV:
+Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+PREGUNTA:
+¿Qué categoría generó las mayores ventas?
+
+Responde únicamente con el nombre de la categoría
+y el monto total de ventas.
+","Technology — $839,893.28",Technology 839893.2790,1,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).
+PENDIENTE,N1,RAG,10,"
+Eres un asistente que analiza información empresarial.
+
+Utiliza exclusivamente el contexto recuperado.
+No inventes categorías ni cantidades.
+Identifica la categoría con mayores ventas.
+
+CONTEXTO RECUPERADO DEL CSV:
+Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+PREGUNTA:
+¿Qué categoría generó las mayores ventas?
+
+Responde únicamente con el nombre de la categoría
+y el monto total de ventas.
+","Technology — $839,893.28",Technology 839893.2790,1,Se incorporó contexto recuperado del CSV mediante Pandas (RAG).

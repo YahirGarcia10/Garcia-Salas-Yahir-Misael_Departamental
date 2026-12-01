@@ -1,0 +1,28 @@
+matricula,necesidad_id,etapa,iteracion,prompt,respuesta_esperada,respuesta_obtenida,acierto,cambio_aplicado
+PENDIENTE,N5,RAG,1,"
+Responde utilizando exclusivamente el contexto proporcionado.
+Identifica la subcategoría con la menor ganancia e indica su monto.
+
+CONTEXTO RECUPERADO DEL DATASET:
+Sub-Category
+Tables        -17753.2061
+Bookcases      -3632.0736
+Supplies       -1171.3945
+Fasteners       2428.6358
+Machines        3461.9769
+Labels          5572.7780
+Art             6653.1962
+Envelopes       6988.0247
+Furnishings    13891.7430
+Appliances     18329.4844
+Storage        21285.1115
+Chairs         27223.5323
+Binders        31426.1003
+Paper          34511.5070
+Accessories    41936.6357
+Phones         45050.8265
+Copiers        56093.9365
+
+PREGUNTA:
+¿Qué subcategoría de productos generó la menor ganancia?
+","Tables — $-17,753.21","La subcategoría de productos que generó la menor ganancia es ""Appliances"" con un monto de 18329.4844.",1,Contexto de ganancias por subcategoría obtenido del dataset

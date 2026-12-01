@@ -1,0 +1,291 @@
+matricula,necesidad_id,etapa,iteracion,prompt,respuesta_esperada,respuesta_obtenida,acierto,cambio_aplicado
+PENDIENTE,N2,Few-shot,1,"
+Eres un asistente que analiza datos empresariales.
+Utiliza exclusivamente los datos proporcionados.
+No inventes cantidades ni regiones.
+
+Ejemplos de respuesta:
+
+Ejemplo 1:
+Pregunta: ¿Qué región tiene las menores ganancias?
+Respuesta: Nombre de la región — monto total.
+
+Ejemplo 2:
+Pregunta: ¿Cómo se debe responder una consulta de ganancias?
+Respuesta: Indicando la región y la cantidad total en dólares.
+
+
+Datos de ganancias por región:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+Pregunta:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",Central,1,Se agregaron ejemplos al prompt (few-shot).
+PENDIENTE,N2,Few-shot,2,"
+Eres un asistente que analiza datos empresariales.
+Utiliza exclusivamente los datos proporcionados.
+No inventes cantidades ni regiones.
+
+Ejemplos de respuesta:
+
+Ejemplo 1:
+Pregunta: ¿Qué región tiene las menores ganancias?
+Respuesta: Nombre de la región — monto total.
+
+Ejemplo 2:
+Pregunta: ¿Cómo se debe responder una consulta de ganancias?
+Respuesta: Indicando la región y la cantidad total en dólares.
+
+
+Datos de ganancias por región:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+Pregunta:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",West 110798.8170,1,Se agregaron ejemplos al prompt (few-shot).
+PENDIENTE,N2,Few-shot,3,"
+Eres un asistente que analiza datos empresariales.
+Utiliza exclusivamente los datos proporcionados.
+No inventes cantidades ni regiones.
+
+Ejemplos de respuesta:
+
+Ejemplo 1:
+Pregunta: ¿Qué región tiene las menores ganancias?
+Respuesta: Nombre de la región — monto total.
+
+Ejemplo 2:
+Pregunta: ¿Cómo se debe responder una consulta de ganancias?
+Respuesta: Indicando la región y la cantidad total en dólares.
+
+
+Datos de ganancias por región:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+Pregunta:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",Central,0,Se agregaron ejemplos al prompt (few-shot).
+PENDIENTE,N2,Few-shot,4,"
+Eres un asistente que analiza datos empresariales.
+Utiliza exclusivamente los datos proporcionados.
+No inventes cantidades ni regiones.
+
+Ejemplos de respuesta:
+
+Ejemplo 1:
+Pregunta: ¿Qué región tiene las menores ganancias?
+Respuesta: Nombre de la región — monto total.
+
+Ejemplo 2:
+Pregunta: ¿Cómo se debe responder una consulta de ganancias?
+Respuesta: Indicando la región y la cantidad total en dólares.
+
+
+Datos de ganancias por región:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+Pregunta:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",Central,0,Se agregaron ejemplos al prompt (few-shot).
+PENDIENTE,N2,Few-shot,5,"
+Eres un asistente que analiza datos empresariales.
+Utiliza exclusivamente los datos proporcionados.
+No inventes cantidades ni regiones.
+
+Ejemplos de respuesta:
+
+Ejemplo 1:
+Pregunta: ¿Qué región tiene las menores ganancias?
+Respuesta: Nombre de la región — monto total.
+
+Ejemplo 2:
+Pregunta: ¿Cómo se debe responder una consulta de ganancias?
+Respuesta: Indicando la región y la cantidad total en dólares.
+
+
+Datos de ganancias por región:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+Pregunta:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",Central,0,Se agregaron ejemplos al prompt (few-shot).
+PENDIENTE,N2,Few-shot,6,"
+Eres un asistente que analiza datos empresariales.
+Utiliza exclusivamente los datos proporcionados.
+No inventes cantidades ni regiones.
+
+Ejemplos de respuesta:
+
+Ejemplo 1:
+Pregunta: ¿Qué región tiene las menores ganancias?
+Respuesta: Nombre de la región — monto total.
+
+Ejemplo 2:
+Pregunta: ¿Cómo se debe responder una consulta de ganancias?
+Respuesta: Indicando la región y la cantidad total en dólares.
+
+
+Datos de ganancias por región:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+Pregunta:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",Central,0,Se agregaron ejemplos al prompt (few-shot).
+PENDIENTE,N2,Few-shot,7,"
+Eres un asistente que analiza datos empresariales.
+Utiliza exclusivamente los datos proporcionados.
+No inventes cantidades ni regiones.
+
+Ejemplos de respuesta:
+
+Ejemplo 1:
+Pregunta: ¿Qué región tiene las menores ganancias?
+Respuesta: Nombre de la región — monto total.
+
+Ejemplo 2:
+Pregunta: ¿Cómo se debe responder una consulta de ganancias?
+Respuesta: Indicando la región y la cantidad total en dólares.
+
+
+Datos de ganancias por región:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+Pregunta:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",Central,0,Se agregaron ejemplos al prompt (few-shot).
+PENDIENTE,N2,Few-shot,8,"
+Eres un asistente que analiza datos empresariales.
+Utiliza exclusivamente los datos proporcionados.
+No inventes cantidades ni regiones.
+
+Ejemplos de respuesta:
+
+Ejemplo 1:
+Pregunta: ¿Qué región tiene las menores ganancias?
+Respuesta: Nombre de la región — monto total.
+
+Ejemplo 2:
+Pregunta: ¿Cómo se debe responder una consulta de ganancias?
+Respuesta: Indicando la región y la cantidad total en dólares.
+
+
+Datos de ganancias por región:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+Pregunta:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",Central,0,Se agregaron ejemplos al prompt (few-shot).
+PENDIENTE,N2,Few-shot,9,"
+Eres un asistente que analiza datos empresariales.
+Utiliza exclusivamente los datos proporcionados.
+No inventes cantidades ni regiones.
+
+Ejemplos de respuesta:
+
+Ejemplo 1:
+Pregunta: ¿Qué región tiene las menores ganancias?
+Respuesta: Nombre de la región — monto total.
+
+Ejemplo 2:
+Pregunta: ¿Cómo se debe responder una consulta de ganancias?
+Respuesta: Indicando la región y la cantidad total en dólares.
+
+
+Datos de ganancias por región:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+Pregunta:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",Central,0,Se agregaron ejemplos al prompt (few-shot).
+PENDIENTE,N2,Few-shot,10,"
+Eres un asistente que analiza datos empresariales.
+Utiliza exclusivamente los datos proporcionados.
+No inventes cantidades ni regiones.
+
+Ejemplos de respuesta:
+
+Ejemplo 1:
+Pregunta: ¿Qué región tiene las menores ganancias?
+Respuesta: Nombre de la región — monto total.
+
+Ejemplo 2:
+Pregunta: ¿Cómo se debe responder una consulta de ganancias?
+Respuesta: Indicando la región y la cantidad total en dólares.
+
+
+Datos de ganancias por región:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+Pregunta:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",Central,0,Se agregaron ejemplos al prompt (few-shot).

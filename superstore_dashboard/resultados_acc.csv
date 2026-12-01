@@ -1,0 +1,21 @@
+Necesidad,Etapa,Aciertos,Total,ACC (%)
+N1,Inicial,10,10,100.0
+N1,Few-shot,0,10,0.0
+N1,RAG,4,10,40.0
+N1,Harness,1,10,10.0
+N2,Inicial,10,10,100.0
+N2,Few-shot,2,10,20.0
+N2,RAG,10,10,100.0
+N2,Harness,6,10,60.0
+N3,Inicial,8,10,80.0
+N3,Few-shot,9,10,90.0
+N3,RAG,9,10,90.0
+N3,Harness,8,10,80.0
+N4,Inicial,9,10,90.0
+N4,Few-shot,10,10,100.0
+N4,RAG,5,10,50.0
+N4,Harness,10,10,100.0
+N5,Inicial,10,10,100.0
+N5,Few-shot,10,10,100.0
+N5,RAG,1,1,100.0
+N5,Harness,10,10,100.0

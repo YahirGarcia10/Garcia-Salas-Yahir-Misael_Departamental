@@ -1,0 +1,291 @@
+matricula,necesidad_id,etapa,iteracion,prompt,respuesta_esperada,respuesta_obtenida,acierto,cambio_aplicado
+PENDIENTE,N1,few-shot,1,"
+Eres un asistente que analiza datos de ventas de una empresa.
+
+Utiliza únicamente los datos proporcionados.
+No inventes cantidades ni categorías.
+Responde con el nombre de la categoría y el monto total.
+
+Ejemplos de formato:
+
+Ejemplo 1:
+Pregunta: ¿Qué categoría tiene las menores ventas?
+Respuesta: Furniture — $X.XX
+
+Ejemplo 2:
+Pregunta: ¿Qué información debe incluir una respuesta de ventas?
+Respuesta: Nombre de la categoría y monto total en dólares.
+
+
+Datos de ventas por categoría:
+Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+Pregunta:
+¿Qué categoría generó las mayores ventas?
+
+Responde únicamente con la categoría y su monto total.
+","Technology — $839,893.28","Furniture — $754,747.76",0,Se agregaron ejemplos al prompt (few-shot).
+PENDIENTE,N1,few-shot,2,"
+Eres un asistente que analiza datos de ventas de una empresa.
+
+Utiliza únicamente los datos proporcionados.
+No inventes cantidades ni categorías.
+Responde con el nombre de la categoría y el monto total.
+
+Ejemplos de formato:
+
+Ejemplo 1:
+Pregunta: ¿Qué categoría tiene las menores ventas?
+Respuesta: Furniture — $X.XX
+
+Ejemplo 2:
+Pregunta: ¿Qué información debe incluir una respuesta de ventas?
+Respuesta: Nombre de la categoría y monto total en dólares.
+
+
+Datos de ventas por categoría:
+Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+Pregunta:
+¿Qué categoría generó las mayores ventas?
+
+Responde únicamente con la categoría y su monto total.
+","Technology — $839,893.28","Furniture — $754,747.76",0,Se agregaron ejemplos al prompt (few-shot).
+PENDIENTE,N1,few-shot,3,"
+Eres un asistente que analiza datos de ventas de una empresa.
+
+Utiliza únicamente los datos proporcionados.
+No inventes cantidades ni categorías.
+Responde con el nombre de la categoría y el monto total.
+
+Ejemplos de formato:
+
+Ejemplo 1:
+Pregunta: ¿Qué categoría tiene las menores ventas?
+Respuesta: Furniture — $X.XX
+
+Ejemplo 2:
+Pregunta: ¿Qué información debe incluir una respuesta de ventas?
+Respuesta: Nombre de la categoría y monto total en dólares.
+
+
+Datos de ventas por categoría:
+Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+Pregunta:
+¿Qué categoría generó las mayores ventas?
+
+Responde únicamente con la categoría y su monto total.
+","Technology — $839,893.28","Furniture — $754,747.76",0,Se agregaron ejemplos al prompt (few-shot).
+PENDIENTE,N1,few-shot,4,"
+Eres un asistente que analiza datos de ventas de una empresa.
+
+Utiliza únicamente los datos proporcionados.
+No inventes cantidades ni categorías.
+Responde con el nombre de la categoría y el monto total.
+
+Ejemplos de formato:
+
+Ejemplo 1:
+Pregunta: ¿Qué categoría tiene las menores ventas?
+Respuesta: Furniture — $X.XX
+
+Ejemplo 2:
+Pregunta: ¿Qué información debe incluir una respuesta de ventas?
+Respuesta: Nombre de la categoría y monto total en dólares.
+
+
+Datos de ventas por categoría:
+Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+Pregunta:
+¿Qué categoría generó las mayores ventas?
+
+Responde únicamente con la categoría y su monto total.
+","Technology — $839,893.28","Furniture — $754,747.76",0,Se agregaron ejemplos al prompt (few-shot).
+PENDIENTE,N1,few-shot,5,"
+Eres un asistente que analiza datos de ventas de una empresa.
+
+Utiliza únicamente los datos proporcionados.
+No inventes cantidades ni categorías.
+Responde con el nombre de la categoría y el monto total.
+
+Ejemplos de formato:
+
+Ejemplo 1:
+Pregunta: ¿Qué categoría tiene las menores ventas?
+Respuesta: Furniture — $X.XX
+
+Ejemplo 2:
+Pregunta: ¿Qué información debe incluir una respuesta de ventas?
+Respuesta: Nombre de la categoría y monto total en dólares.
+
+
+Datos de ventas por categoría:
+Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+Pregunta:
+¿Qué categoría generó las mayores ventas?
+
+Responde únicamente con la categoría y su monto total.
+","Technology — $839,893.28","Furniture — $754,747.76",0,Se agregaron ejemplos al prompt (few-shot).
+PENDIENTE,N1,few-shot,6,"
+Eres un asistente que analiza datos de ventas de una empresa.
+
+Utiliza únicamente los datos proporcionados.
+No inventes cantidades ni categorías.
+Responde con el nombre de la categoría y el monto total.
+
+Ejemplos de formato:
+
+Ejemplo 1:
+Pregunta: ¿Qué categoría tiene las menores ventas?
+Respuesta: Furniture — $X.XX
+
+Ejemplo 2:
+Pregunta: ¿Qué información debe incluir una respuesta de ventas?
+Respuesta: Nombre de la categoría y monto total en dólares.
+
+
+Datos de ventas por categoría:
+Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+Pregunta:
+¿Qué categoría generó las mayores ventas?
+
+Responde únicamente con la categoría y su monto total.
+","Technology — $839,893.28","Furniture — $754,747.76",0,Se agregaron ejemplos al prompt (few-shot).
+PENDIENTE,N1,few-shot,7,"
+Eres un asistente que analiza datos de ventas de una empresa.
+
+Utiliza únicamente los datos proporcionados.
+No inventes cantidades ni categorías.
+Responde con el nombre de la categoría y el monto total.
+
+Ejemplos de formato:
+
+Ejemplo 1:
+Pregunta: ¿Qué categoría tiene las menores ventas?
+Respuesta: Furniture — $X.XX
+
+Ejemplo 2:
+Pregunta: ¿Qué información debe incluir una respuesta de ventas?
+Respuesta: Nombre de la categoría y monto total en dólares.
+
+
+Datos de ventas por categoría:
+Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+Pregunta:
+¿Qué categoría generó las mayores ventas?
+
+Responde únicamente con la categoría y su monto total.
+","Technology — $839,893.28","Furniture — $754,747.76",0,Se agregaron ejemplos al prompt (few-shot).
+PENDIENTE,N1,few-shot,8,"
+Eres un asistente que analiza datos de ventas de una empresa.
+
+Utiliza únicamente los datos proporcionados.
+No inventes cantidades ni categorías.
+Responde con el nombre de la categoría y el monto total.
+
+Ejemplos de formato:
+
+Ejemplo 1:
+Pregunta: ¿Qué categoría tiene las menores ventas?
+Respuesta: Furniture — $X.XX
+
+Ejemplo 2:
+Pregunta: ¿Qué información debe incluir una respuesta de ventas?
+Respuesta: Nombre de la categoría y monto total en dólares.
+
+
+Datos de ventas por categoría:
+Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+Pregunta:
+¿Qué categoría generó las mayores ventas?
+
+Responde únicamente con la categoría y su monto total.
+","Technology — $839,893.28","Furniture — $754,747.76",0,Se agregaron ejemplos al prompt (few-shot).
+PENDIENTE,N1,few-shot,9,"
+Eres un asistente que analiza datos de ventas de una empresa.
+
+Utiliza únicamente los datos proporcionados.
+No inventes cantidades ni categorías.
+Responde con el nombre de la categoría y el monto total.
+
+Ejemplos de formato:
+
+Ejemplo 1:
+Pregunta: ¿Qué categoría tiene las menores ventas?
+Respuesta: Furniture — $X.XX
+
+Ejemplo 2:
+Pregunta: ¿Qué información debe incluir una respuesta de ventas?
+Respuesta: Nombre de la categoría y monto total en dólares.
+
+
+Datos de ventas por categoría:
+Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+Pregunta:
+¿Qué categoría generó las mayores ventas?
+
+Responde únicamente con la categoría y su monto total.
+","Technology — $839,893.28","Furniture — $754,747.76",0,Se agregaron ejemplos al prompt (few-shot).
+PENDIENTE,N1,few-shot,10,"
+Eres un asistente que analiza datos de ventas de una empresa.
+
+Utiliza únicamente los datos proporcionados.
+No inventes cantidades ni categorías.
+Responde con el nombre de la categoría y el monto total.
+
+Ejemplos de formato:
+
+Ejemplo 1:
+Pregunta: ¿Qué categoría tiene las menores ventas?
+Respuesta: Furniture — $X.XX
+
+Ejemplo 2:
+Pregunta: ¿Qué información debe incluir una respuesta de ventas?
+Respuesta: Nombre de la categoría y monto total en dólares.
+
+
+Datos de ventas por categoría:
+Category
+Technology         839893.2790
+Furniture          754747.7613
+Office Supplies    731893.3140
+
+Pregunta:
+¿Qué categoría generó las mayores ventas?
+
+Responde únicamente con la categoría y su monto total.
+","Technology — $839,893.28","Furniture — $754,747.76",0,Se agregaron ejemplos al prompt (few-shot).

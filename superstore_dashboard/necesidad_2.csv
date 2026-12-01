@@ -1,0 +1,161 @@
+matricula,necesidad_id,etapa,iteracion,prompt,respuesta_esperada,respuesta_obtenida,acierto,cambio_aplicado
+PENDIENTE,N2,Inicial,1,"
+Eres un asistente que analiza datos empresariales.
+
+Datos de ganancias por región:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+Pregunta:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",West,1,Sin cambios; etapa inicial.
+PENDIENTE,N2,Inicial,2,"
+Eres un asistente que analiza datos empresariales.
+
+Datos de ganancias por región:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+Pregunta:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",West,1,Sin cambios; etapa inicial.
+PENDIENTE,N2,Inicial,3,"
+Eres un asistente que analiza datos empresariales.
+
+Datos de ganancias por región:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+Pregunta:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",West,1,Sin cambios; etapa inicial.
+PENDIENTE,N2,Inicial,4,"
+Eres un asistente que analiza datos empresariales.
+
+Datos de ganancias por región:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+Pregunta:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",West,1,Sin cambios; etapa inicial.
+PENDIENTE,N2,Inicial,5,"
+Eres un asistente que analiza datos empresariales.
+
+Datos de ganancias por región:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+Pregunta:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",West,1,Sin cambios; etapa inicial.
+PENDIENTE,N2,Inicial,6,"
+Eres un asistente que analiza datos empresariales.
+
+Datos de ganancias por región:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+Pregunta:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",West,1,Sin cambios; etapa inicial.
+PENDIENTE,N2,Inicial,7,"
+Eres un asistente que analiza datos empresariales.
+
+Datos de ganancias por región:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+Pregunta:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",West,1,Sin cambios; etapa inicial.
+PENDIENTE,N2,Inicial,8,"
+Eres un asistente que analiza datos empresariales.
+
+Datos de ganancias por región:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+Pregunta:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",West,1,Sin cambios; etapa inicial.
+PENDIENTE,N2,Inicial,9,"
+Eres un asistente que analiza datos empresariales.
+
+Datos de ganancias por región:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+Pregunta:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",West,1,Sin cambios; etapa inicial.
+PENDIENTE,N2,Inicial,10,"
+Eres un asistente que analiza datos empresariales.
+
+Datos de ganancias por región:
+Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+Pregunta:
+¿Qué región obtuvo la mayor ganancia?
+
+Responde únicamente con el nombre de la región
+y el monto total de ganancias.
+","West — $110,798.82",West,1,Sin cambios; etapa inicial.

@@ -1,0 +1,178 @@
+matricula,necesidad_id,etapa,iteracion,prompt,respuesta_esperada,respuesta_obtenida,acierto,cambio_aplicado
+PENDIENTE,N2,Harness,1,"
+    Eres un asistente de análisis empresarial.
+    Utiliza únicamente los datos proporcionados.
+    No inventes información.
+
+    DATOS RECUPERADOS:
+    Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+    PREGUNTA:
+    ¿Qué región obtuvo la mayor ganancia?
+
+    Responde con la región y el monto total.
+    ","West — $110,798.82","West, 110,798.8170",1,"Se integró un harness para coordinar datos, modelo y ejecución."
+PENDIENTE,N2,Harness,2,"
+    Eres un asistente de análisis empresarial.
+    Utiliza únicamente los datos proporcionados.
+    No inventes información.
+
+    DATOS RECUPERADOS:
+    Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+    PREGUNTA:
+    ¿Qué región obtuvo la mayor ganancia?
+
+    Responde con la región y el monto total.
+    ","West — $110,798.82","West region obtuvo la mayor ganancia con un monto total de $11,079,881.81.",0,"Se integró un harness para coordinar datos, modelo y ejecución."
+PENDIENTE,N2,Harness,3,"
+    Eres un asistente de análisis empresarial.
+    Utiliza únicamente los datos proporcionados.
+    No inventes información.
+
+    DATOS RECUPERADOS:
+    Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+    PREGUNTA:
+    ¿Qué región obtuvo la mayor ganancia?
+
+    Responde con la región y el monto total.
+    ","West — $110,798.82",West: 110798.8170 USD,1,"Se integró un harness para coordinar datos, modelo y ejecución."
+PENDIENTE,N2,Harness,4,"
+    Eres un asistente de análisis empresarial.
+    Utiliza únicamente los datos proporcionados.
+    No inventes información.
+
+    DATOS RECUPERADOS:
+    Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+    PREGUNTA:
+    ¿Qué región obtuvo la mayor ganancia?
+
+    Responde con la región y el monto total.
+    ","West — $110,798.82","West, 110798.8170",1,"Se integró un harness para coordinar datos, modelo y ejecución."
+PENDIENTE,N2,Harness,5,"
+    Eres un asistente de análisis empresarial.
+    Utiliza únicamente los datos proporcionados.
+    No inventes información.
+
+    DATOS RECUPERADOS:
+    Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+    PREGUNTA:
+    ¿Qué región obtuvo la mayor ganancia?
+
+    Responde con la región y el monto total.
+    ","West — $110,798.82","Region: Central
+Monto total: 398,653,070",0,"Se integró un harness para coordinar datos, modelo y ejecución."
+PENDIENTE,N2,Harness,6,"
+    Eres un asistente de análisis empresarial.
+    Utiliza únicamente los datos proporcionados.
+    No inventes información.
+
+    DATOS RECUPERADOS:
+    Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+    PREGUNTA:
+    ¿Qué región obtuvo la mayor ganancia?
+
+    Responde con la región y el monto total.
+    ","West — $110,798.82","West: 110798.8170
+East: 94883.2603
+South: 46749.4303
+Central: 39865.3070
+
+Ganancia total: 110798.8170 + 94883.2603 + 46749.4303 + 39865.3070 = 302196.8073",1,"Se integró un harness para coordinar datos, modelo y ejecución."
+PENDIENTE,N2,Harness,7,"
+    Eres un asistente de análisis empresarial.
+    Utiliza únicamente los datos proporcionados.
+    No inventes información.
+
+    DATOS RECUPERADOS:
+    Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+    PREGUNTA:
+    ¿Qué región obtuvo la mayor ganancia?
+
+    Responde con la región y el monto total.
+    ","West — $110,798.82","West region obtuvo la mayor ganancia con un monto total de $11,079,881.81.",0,"Se integró un harness para coordinar datos, modelo y ejecución."
+PENDIENTE,N2,Harness,8,"
+    Eres un asistente de análisis empresarial.
+    Utiliza únicamente los datos proporcionados.
+    No inventes información.
+
+    DATOS RECUPERADOS:
+    Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+    PREGUNTA:
+    ¿Qué región obtuvo la mayor ganancia?
+
+    Responde con la región y el monto total.
+    ","West — $110,798.82","Region: Central
+Monto total: 398,653,070.00",0,"Se integró un harness para coordinar datos, modelo y ejecución."
+PENDIENTE,N2,Harness,9,"
+    Eres un asistente de análisis empresarial.
+    Utiliza únicamente los datos proporcionados.
+    No inventes información.
+
+    DATOS RECUPERADOS:
+    Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+    PREGUNTA:
+    ¿Qué región obtuvo la mayor ganancia?
+
+    Responde con la región y el monto total.
+    ","West — $110,798.82","West, 110,798.8170",1,"Se integró un harness para coordinar datos, modelo y ejecución."
+PENDIENTE,N2,Harness,10,"
+    Eres un asistente de análisis empresarial.
+    Utiliza únicamente los datos proporcionados.
+    No inventes información.
+
+    DATOS RECUPERADOS:
+    Region
+West       110798.8170
+East        94883.2603
+South       46749.4303
+Central     39865.3070
+
+    PREGUNTA:
+    ¿Qué región obtuvo la mayor ganancia?
+
+    Responde con la región y el monto total.
+    ","West — $110,798.82",West,1,"Se integró un harness para coordinar datos, modelo y ejecución."

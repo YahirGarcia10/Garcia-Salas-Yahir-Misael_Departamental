@@ -1,0 +1,299 @@
+matricula,necesidad_id,etapa,iteracion,prompt,respuesta_esperada,respuesta_obtenida,acierto,cambio_aplicado
+PENDIENTE,N4,Few-shot,1,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente los datos proporcionados.
+No inventes cantidades ni porcentajes.
+
+Ejemplos:
+
+Ejemplo 1:
+Pregunta: ¿Cuáles son los indicadores financieros de una empresa?
+Respuesta: Ventas: monto total | Ganancias: monto total | Margen: porcentaje.
+
+Ejemplo 2:
+Pregunta: ¿Cómo se presenta el margen de ganancia?
+Respuesta: Como un porcentaje calculado a partir de las ganancias y las ventas.
+
+
+Datos generales:
+Ventas: $2,326,534.35
+Ganancias: $292,296.81
+Margen: 12.56%
+
+Pregunta:
+¿Cuál es el total de ventas, ganancias y margen de ganancia
+de la empresa?
+
+Responde indicando los tres indicadores.
+","Ventas: $2,326,534.35 | Ganancias: $292,296.81 | Margen: 12.56%","Ventas: $2,326,534.35
+Ganancias: $292,296.81
+Margen: 12.56%",1,Se agregaron ejemplos al prompt (few-shot).
+PENDIENTE,N4,Few-shot,2,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente los datos proporcionados.
+No inventes cantidades ni porcentajes.
+
+Ejemplos:
+
+Ejemplo 1:
+Pregunta: ¿Cuáles son los indicadores financieros de una empresa?
+Respuesta: Ventas: monto total | Ganancias: monto total | Margen: porcentaje.
+
+Ejemplo 2:
+Pregunta: ¿Cómo se presenta el margen de ganancia?
+Respuesta: Como un porcentaje calculado a partir de las ganancias y las ventas.
+
+
+Datos generales:
+Ventas: $2,326,534.35
+Ganancias: $292,296.81
+Margen: 12.56%
+
+Pregunta:
+¿Cuál es el total de ventas, ganancias y margen de ganancia
+de la empresa?
+
+Responde indicando los tres indicadores.
+","Ventas: $2,326,534.35 | Ganancias: $292,296.81 | Margen: 12.56%","Ventas: $2,326,534.35
+Ganancias: $292,296.81
+Margen: 12.56%",1,Se agregaron ejemplos al prompt (few-shot).
+PENDIENTE,N4,Few-shot,3,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente los datos proporcionados.
+No inventes cantidades ni porcentajes.
+
+Ejemplos:
+
+Ejemplo 1:
+Pregunta: ¿Cuáles son los indicadores financieros de una empresa?
+Respuesta: Ventas: monto total | Ganancias: monto total | Margen: porcentaje.
+
+Ejemplo 2:
+Pregunta: ¿Cómo se presenta el margen de ganancia?
+Respuesta: Como un porcentaje calculado a partir de las ganancias y las ventas.
+
+
+Datos generales:
+Ventas: $2,326,534.35
+Ganancias: $292,296.81
+Margen: 12.56%
+
+Pregunta:
+¿Cuál es el total de ventas, ganancias y margen de ganancia
+de la empresa?
+
+Responde indicando los tres indicadores.
+","Ventas: $2,326,534.35 | Ganancias: $292,296.81 | Margen: 12.56%","Ventas: $2,326,534.35
+Ganancias: $292,296.81
+Margen: 12.56%",1,Se agregaron ejemplos al prompt (few-shot).
+PENDIENTE,N4,Few-shot,4,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente los datos proporcionados.
+No inventes cantidades ni porcentajes.
+
+Ejemplos:
+
+Ejemplo 1:
+Pregunta: ¿Cuáles son los indicadores financieros de una empresa?
+Respuesta: Ventas: monto total | Ganancias: monto total | Margen: porcentaje.
+
+Ejemplo 2:
+Pregunta: ¿Cómo se presenta el margen de ganancia?
+Respuesta: Como un porcentaje calculado a partir de las ganancias y las ventas.
+
+
+Datos generales:
+Ventas: $2,326,534.35
+Ganancias: $292,296.81
+Margen: 12.56%
+
+Pregunta:
+¿Cuál es el total de ventas, ganancias y margen de ganancia
+de la empresa?
+
+Responde indicando los tres indicadores.
+","Ventas: $2,326,534.35 | Ganancias: $292,296.81 | Margen: 12.56%","Ventas: $2,326,534.35
+Ganancias: $292,296.81
+Margen: 12.56%",1,Se agregaron ejemplos al prompt (few-shot).
+PENDIENTE,N4,Few-shot,5,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente los datos proporcionados.
+No inventes cantidades ni porcentajes.
+
+Ejemplos:
+
+Ejemplo 1:
+Pregunta: ¿Cuáles son los indicadores financieros de una empresa?
+Respuesta: Ventas: monto total | Ganancias: monto total | Margen: porcentaje.
+
+Ejemplo 2:
+Pregunta: ¿Cómo se presenta el margen de ganancia?
+Respuesta: Como un porcentaje calculado a partir de las ganancias y las ventas.
+
+
+Datos generales:
+Ventas: $2,326,534.35
+Ganancias: $292,296.81
+Margen: 12.56%
+
+Pregunta:
+¿Cuál es el total de ventas, ganancias y margen de ganancia
+de la empresa?
+
+Responde indicando los tres indicadores.
+","Ventas: $2,326,534.35 | Ganancias: $292,296.81 | Margen: 12.56%","Ventas: $2,326,534.35
+Ganancias: $292,296.81
+Margen: 12.56%",1,Se agregaron ejemplos al prompt (few-shot).
+PENDIENTE,N4,Few-shot,6,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente los datos proporcionados.
+No inventes cantidades ni porcentajes.
+
+Ejemplos:
+
+Ejemplo 1:
+Pregunta: ¿Cuáles son los indicadores financieros de una empresa?
+Respuesta: Ventas: monto total | Ganancias: monto total | Margen: porcentaje.
+
+Ejemplo 2:
+Pregunta: ¿Cómo se presenta el margen de ganancia?
+Respuesta: Como un porcentaje calculado a partir de las ganancias y las ventas.
+
+
+Datos generales:
+Ventas: $2,326,534.35
+Ganancias: $292,296.81
+Margen: 12.56%
+
+Pregunta:
+¿Cuál es el total de ventas, ganancias y margen de ganancia
+de la empresa?
+
+Responde indicando los tres indicadores.
+","Ventas: $2,326,534.35 | Ganancias: $292,296.81 | Margen: 12.56%","$2,326,534.35 | $292,296.81 | 12.56%",1,Se agregaron ejemplos al prompt (few-shot).
+PENDIENTE,N4,Few-shot,7,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente los datos proporcionados.
+No inventes cantidades ni porcentajes.
+
+Ejemplos:
+
+Ejemplo 1:
+Pregunta: ¿Cuáles son los indicadores financieros de una empresa?
+Respuesta: Ventas: monto total | Ganancias: monto total | Margen: porcentaje.
+
+Ejemplo 2:
+Pregunta: ¿Cómo se presenta el margen de ganancia?
+Respuesta: Como un porcentaje calculado a partir de las ganancias y las ventas.
+
+
+Datos generales:
+Ventas: $2,326,534.35
+Ganancias: $292,296.81
+Margen: 12.56%
+
+Pregunta:
+¿Cuál es el total de ventas, ganancias y margen de ganancia
+de la empresa?
+
+Responde indicando los tres indicadores.
+","Ventas: $2,326,534.35 | Ganancias: $292,296.81 | Margen: 12.56%","Ventas: $2,326,534.35
+Ganancias: $292,296.81
+Margen: 12.56%",1,Se agregaron ejemplos al prompt (few-shot).
+PENDIENTE,N4,Few-shot,8,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente los datos proporcionados.
+No inventes cantidades ni porcentajes.
+
+Ejemplos:
+
+Ejemplo 1:
+Pregunta: ¿Cuáles son los indicadores financieros de una empresa?
+Respuesta: Ventas: monto total | Ganancias: monto total | Margen: porcentaje.
+
+Ejemplo 2:
+Pregunta: ¿Cómo se presenta el margen de ganancia?
+Respuesta: Como un porcentaje calculado a partir de las ganancias y las ventas.
+
+
+Datos generales:
+Ventas: $2,326,534.35
+Ganancias: $292,296.81
+Margen: 12.56%
+
+Pregunta:
+¿Cuál es el total de ventas, ganancias y margen de ganancia
+de la empresa?
+
+Responde indicando los tres indicadores.
+","Ventas: $2,326,534.35 | Ganancias: $292,296.81 | Margen: 12.56%","Ventas: $2,326,534.35
+Ganancias: $292,296.81
+Margen: 12.56%",1,Se agregaron ejemplos al prompt (few-shot).
+PENDIENTE,N4,Few-shot,9,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente los datos proporcionados.
+No inventes cantidades ni porcentajes.
+
+Ejemplos:
+
+Ejemplo 1:
+Pregunta: ¿Cuáles son los indicadores financieros de una empresa?
+Respuesta: Ventas: monto total | Ganancias: monto total | Margen: porcentaje.
+
+Ejemplo 2:
+Pregunta: ¿Cómo se presenta el margen de ganancia?
+Respuesta: Como un porcentaje calculado a partir de las ganancias y las ventas.
+
+
+Datos generales:
+Ventas: $2,326,534.35
+Ganancias: $292,296.81
+Margen: 12.56%
+
+Pregunta:
+¿Cuál es el total de ventas, ganancias y margen de ganancia
+de la empresa?
+
+Responde indicando los tres indicadores.
+","Ventas: $2,326,534.35 | Ganancias: $292,296.81 | Margen: 12.56%","Ventas: $2,326,534.35
+Ganancias: $292,296.81
+Margen: 12.56%",1,Se agregaron ejemplos al prompt (few-shot).
+PENDIENTE,N4,Few-shot,10,"
+Eres un asistente especializado en análisis empresarial.
+
+Utiliza exclusivamente los datos proporcionados.
+No inventes cantidades ni porcentajes.
+
+Ejemplos:
+
+Ejemplo 1:
+Pregunta: ¿Cuáles son los indicadores financieros de una empresa?
+Respuesta: Ventas: monto total | Ganancias: monto total | Margen: porcentaje.
+
+Ejemplo 2:
+Pregunta: ¿Cómo se presenta el margen de ganancia?
+Respuesta: Como un porcentaje calculado a partir de las ganancias y las ventas.
+
+
+Datos generales:
+Ventas: $2,326,534.35
+Ganancias: $292,296.81
+Margen: 12.56%
+
+Pregunta:
+¿Cuál es el total de ventas, ganancias y margen de ganancia
+de la empresa?
+
+Responde indicando los tres indicadores.
+","Ventas: $2,326,534.35 | Ganancias: $292,296.81 | Margen: 12.56%","Ventas: $2,326,534.35
+Ganancias: $292,296.81
+Margen: 12.56%",1,Se agregaron ejemplos al prompt (few-shot).
